@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:14:08.159Z",
+  "updatedAt": "2026-12-03T18:14:14.779Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -3244,6 +3244,76 @@
           "folderPath": "C-产品画册&产品色卡_20260706-0355PM/COLOR 色卡",
           "folderToken": "FRLpfSXp7lYAdmdWiDScJ8o2nsv",
           "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/SdbVbRqR4onYehxIRJjczt74nOh"
+        }
+      }
+    },
+    "rv_mx7vj4dj_xzc5on": {
+      "id": "rv_mx7vj4dj_xzc5on",
+      "status": "pending",
+      "createdAt": "2026-12-03T18:14:10.663Z",
+      "updatedAt": "2026-12-03T18:14:14.581Z",
+      "messageId": "om_x100b7e2f599c8ca0b4c645e44c662f0",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7e2f599c8ca0b4c645e44c662f0"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7e2f59adc0a0cf10d4ea71a4fa2"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "Uw2FbfcayokwGLx50Z5cmGWZnNf"
+      ],
+      "spec": {
+        "kind": "file",
+        "tokens": [
+          "Uw2FbfcayokwGLx50Z5cmGWZnNf"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/COLOR 色卡",
+          "fileNames": [
+            "VRQ折页色卡-电子版RGB.pdf"
+          ],
+          "files": [
+            {
+              "name": "VRQ折页色卡-电子版RGB.pdf",
+              "token": "Uw2FbfcayokwGLx50Z5cmGWZnNf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Uw2FbfcayokwGLx50Z5cmGWZnNf"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM/COLOR 色卡",
+            "token": "FRLpfSXp7lYAdmdWiDScJ8o2nsv",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/FRLpfSXp7lYAdmdWiDScJ8o2nsv"
+          },
+          "links": [
+            {
+              "label": "VRQ折页色卡-电子版RGB.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Uw2FbfcayokwGLx50Z5cmGWZnNf"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/FRLpfSXp7lYAdmdWiDScJ8o2nsv"
+            }
+          ]
+        },
+        "payload": {
+          "fileToken": "Uw2FbfcayokwGLx50Z5cmGWZnNf",
+          "fileType": "file",
+          "reason": "文件夹有新上传/新建",
+          "titleHint": "VRQ折页色卡-电子版RGB.pdf",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/COLOR 色卡",
+          "folderToken": "FRLpfSXp7lYAdmdWiDScJ8o2nsv",
+          "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/Uw2FbfcayokwGLx50Z5cmGWZnNf"
         }
       }
     }
