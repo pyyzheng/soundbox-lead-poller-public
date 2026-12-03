@@ -43,6 +43,7 @@ from lead_filter_common import (
     check_irrelevant_business, check_inquiry_keywords, should_force_inquiry_intent,
     check_marketing_header,
     check_platform_marketplace_notification,
+    check_support_ticket_reply,
     check_marketing_footer,
     check_placeholder,
     check_trivial_content,
@@ -186,6 +187,12 @@ def run_filter_chain(from_addr: str, subject: str, name: str, email: str,
 
     plat_case, reason = check_platform_marketplace_notification(from_addr, subject, body)
     if plat_case:
+        return "reject", [reason]
+
+    ticket, reason = check_support_ticket_reply(
+        from_addr, email, subject, message, body,
+    )
+    if ticket:
         return "reject", [reason]
 
     # 硬拦截：List-Unsubscribe header = 确定性营销邮件
@@ -519,11 +526,20 @@ def process_email(service, msg_data: dict, label_id: str, feishu_token: str, rul
         # ── L3: intent gate ──
         if llm_result.get("intent") == "non_inquiry":
             llm_message = strip_html(llm_result.get("message", ""))
-            if should_force_inquiry_intent(
+            force_inquiry = should_force_inquiry_intent(
                 subject, llm_message,
                 llm_result.get("name", ""), llm_result.get("company", ""),
                 rules=rules, body=body,
-            ) and not check_platform_marketplace_notification(from_email, subject, body)[0]:
+            )
+            platform_case = check_platform_marketplace_notification(from_email, subject, body)[0]
+            support_ticket = check_support_ticket_reply(
+                from_email,
+                llm_result.get("email", "") or fields_pre.get("email", ""),
+                subject,
+                llm_message,
+                body,
+            )[0]
+            if force_inquiry and not platform_case and not support_ticket:
                 log.info(
                     "L3 non_inquiry 覆写为 inquiry: subject=%s | email=%s",
                     subject[:60], (llm_result.get("email") or from_email)[:40],
@@ -535,6 +551,17 @@ def process_email(service, msg_data: dict, label_id: str, feishu_token: str, rul
                          llm_result.get("email", "")[:30],
                          llm_message[:50])
                 return _skip_and_label(service, msg_id, label_id, "skipped", "L3_non_inquiry")
+
+        ticket, ticket_reason = check_support_ticket_reply(
+            from_email,
+            llm_result.get("email", "") or fields_pre.get("email", ""),
+            subject,
+            strip_html(llm_result.get("message", "")),
+            body,
+        )
+        if ticket:
+            log.info("post-LLM 客服工单拦截: %s", ticket_reason)
+            return _skip_and_label(service, msg_id, label_id, "skipped", ticket_reason)
 
         gibberish, gib_reason = check_gibberish_inquiry(
             strip_html(llm_result.get("message", "")),

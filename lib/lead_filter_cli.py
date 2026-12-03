@@ -14,6 +14,7 @@ from lead_filter_common import (
     check_irrelevant_business, check_inquiry_keywords,
     check_supplier_outreach, check_advertising_outreach, check_seo_outreach,
     check_trivial_content, check_short_message,
+    check_support_ticket_reply,
 )
 
 
@@ -50,6 +51,13 @@ def main():
         message, rules, has_message_field=bool(has_message_field),
     )
     if is_short:
+        json.dump({"action": "reject", "score": 1, "signals": [reason]}, sys.stdout, ensure_ascii=False)
+        return
+
+    is_ticket, reason = check_support_ticket_reply(
+        data.get("from", ""), email, subject, message, raw_body,
+    )
+    if is_ticket:
         json.dump({"action": "reject", "score": 1, "signals": [reason]}, sys.stdout, ensure_ascii=False)
         return
 

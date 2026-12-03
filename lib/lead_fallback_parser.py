@@ -29,7 +29,8 @@ from lead_filter_common import (
     check_supplier_outreach, check_advertising_outreach, check_seo_outreach,
     check_trivial_content, check_short_message,
     body_has_message_field,
-    check_irrelevant_business, check_inquiry_keywords
+    check_irrelevant_business, check_inquiry_keywords,
+    check_support_ticket_reply,
 )
 
 RULES_FILE = Path(__file__).parent.parent / "config" / "lead-rules.json"
@@ -840,6 +841,17 @@ def main():
         sys.exit(0)
 
     fields_pre = extract_fields(body)
+    ticket, ticket_reason = check_support_ticket_reply(
+        from_addr,
+        fields_pre.get("email", ""),
+        subject,
+        fields_pre.get("message", ""),
+        body,
+    )
+    if ticket:
+        print(json.dumps({"status": "skipped", "reason": ticket_reason, "_parser": "fallback-rule"}, ensure_ascii=False))
+        sys.exit(0)
+
     gibberish, gibberish_reason = check_gibberish_message(
         fields_pre.get("message", ""),
         filter_rules,

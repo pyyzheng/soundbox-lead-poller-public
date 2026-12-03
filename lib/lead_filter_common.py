@@ -140,6 +140,75 @@ def check_platform_marketplace_notification(from_addr: str, subject: str,
     return False, ""
 
 
+# 广告平台客服工单回执。yandex.com / yandex.ru 是个人邮箱，不能整域拦截。
+_AD_SUPPORT_SENDER = re.compile(
+    r"(?:^|[<(\s\"':：])(?:"
+    r"[\w.+-]*@(?:[\w.-]+\.)?yandex-team\.(?:com|ru)|"
+    r"[\w.+-]*ad(?:s|v|vertising)?-support@[\w.-]*yandex[\w.-]*"
+    r")",
+    re.IGNORECASE,
+)
+_SUPPORT_TICKET_BODY = re.compile(
+    r"(?:"
+    r"请对(?:我的|本次|此|这个)?(?:回答|回复)(?:做出|进行)?评价|"
+    r"我们已经开始解决您的问题|"
+    r"通常需要最多\s*\d+\s*个工作日|"
+    r"please\s+rate\s+(?:my|this|our)\s+(?:answer|response|reply)|"
+    r"we(?:'ve|\s+have)\s+(?:already\s+)?(?:started|begun)\s+(?:to\s+)?"
+    r"(?:work(?:ing)?\s+on|resolv\w*)\s+your\s+(?:issue|request|ticket|case|problem)"
+    r")",
+    re.IGNORECASE,
+)
+_SUPPORT_TICKET_PRODUCT_ASK = re.compile(
+    r"(?:静音舱|隔音舱|电话亭|报价|询价|采购|产品目录|"
+    r"\b(?:pods?|booths?|soundbox|quotation|pricing|catalogue|catalog|brochure|soundproof)\b)",
+    re.IGNORECASE,
+)
+# 官网通知主题自带品牌名，不能当成采购诉求。
+_FORM_SUBJECT_BOILERPLATE = re.compile(
+    r"^\s*message\s+from\s+soundbox\s*$",
+    re.IGNORECASE,
+)
+
+
+def check_support_ticket_reply(
+    from_addr: str = "",
+    email: str = "",
+    subject: str = "",
+    message: str = "",
+    body: str = "",
+) -> Tuple[bool, str]:
+    """硬拦截：广告平台客服在回我们的工单，不是客户询盘。
+
+    006348：cn-ad-support@yandex-team.com，正文是「感谢您提供的信息 /
+    我们已经开始解决您的问题 / 请对我的回答做出评价」。
+    发件人或提取邮箱命中客服地址时直接拦截；只在正文里引用该模板时，
+    若同时有明确采购诉求则放行。
+    """
+    header_blob = " ".join(x for x in (from_addr, email) if x)
+    sender = _AD_SUPPORT_SENDER.search(header_blob)
+    if sender:
+        hit = sender.group(0).strip(" <(\"'")
+        return True, f"support_ticket(sender={hit[:80]})"
+
+    text = "\n".join(x for x in (subject, message, body) if x)
+    if not text.strip():
+        return False, ""
+
+    subj = "" if _FORM_SUBJECT_BOILERPLATE.match(subject or "") else (subject or "")
+    ask_src = " ".join(x for x in (subj, message) if x) or text
+    has_product_ask = bool(_SUPPORT_TICKET_PRODUCT_ASK.search(ask_src))
+
+    quoted = _AD_SUPPORT_SENDER.search(text)
+    if quoted and not has_product_ask:
+        hit = quoted.group(0).strip(" <(\"'")
+        return True, f"support_ticket(quoted_sender={hit[:80]})"
+
+    if _SUPPORT_TICKET_BODY.search(text) and not has_product_ask:
+        return True, "support_ticket(body=csat_ack)"
+    return False, ""
+
+
 
 _VOWELS = set("aeiouAEIOU")
 _CJK_RE = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]")
@@ -793,6 +862,10 @@ def should_force_inquiry_intent(subject: str, message: str, name: str = "",
 
     plat, _ = check_platform_marketplace_notification("", subject, body or message)
     if plat:
+        return False
+
+    ticket, _ = check_support_ticket_reply("", "", subject, message, body or "")
+    if ticket:
         return False
 
     ads, _ = check_advertising_outreach(message, company, subject, body, rules=rules)

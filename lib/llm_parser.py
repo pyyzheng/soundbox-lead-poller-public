@@ -64,6 +64,7 @@ LLM_SYSTEM_PROMPT = """你是线索解析助手。解析邮件表单内容，返
 - 求职/投递简历
 - 劳务/人力中介冷推销（manpower recruitment、staffing agency、deploying skilled professionals、列举 mason/electrician 等工种清单）——对方是卖劳动力给我们，不是买静音舱
 - 纯粹的社交寒暄，无任何产品相关内容
+- 广告平台/客服工单回执：发件人是 cn-ad-support@yandex-team.com 等平台客服，或正文是「感谢您提供的信息」「我们已经开始解决您的问题」「请耐心等待」「请对我的回答做出评价」。对方在回复我们提交的广告工单，不是买静音舱。yandex.com / yandex.ru 个人邮箱不受此条影响
 - 邮件核心内容是"我能为你做什么"而非"我想买你的产品"
 - 测试提交：name 是 "test"/"testing"，或 message 是纯数字/占位符（如 "222"、"123"）
 - Cold outreach 标准模板：先夸你（came across/found/discovered your company/website）→ 再推销自己的服务
@@ -105,6 +106,7 @@ non_inquiry 与 inquiry 主题对比：
 - "quiet pods enquiry" + 询问报价/目录 → inquiry
 - "Message from SoundBox" + "We put your banner at the top of search results" → non_inquiry（SEO 服务推销）
 - "Message from SoundBox" + "accepting guest article submissions" / "for your readers" → non_inquiry（约稿广告）
+- 发件人 cn-ad-support@yandex-team.com，正文「您好！感谢您提供的信息。我们已经开始解决您的问题。请对我的回答做出评价」→ non_inquiry（广告客服工单回执）
 
 ## 渠道识别（channel + sub_channel）
 优先发件人邮箱；仅当邮件本身来自该平台（不是官网表单里随口提到）才改渠道。只输出选项名。

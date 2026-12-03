@@ -60,6 +60,10 @@
       "dribbble.com", "behance.net", "figma.com", "canva.com",
       "upwork.com", "fiverr.com", "freelancer.com", "toptal.com"
     ],
+    "ad_platform_support": [
+      "yandex-team.com",
+      "yandex-team.ru"
+    ],
     "platform_notifications": [
       "google.com", "calendly.com", "zoom.us", "siteground.com",
       "namesilo.com", "godaddy.com", "namecheap.com", "cloudflare.com",
