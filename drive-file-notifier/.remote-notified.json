@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:30:58.819Z",
+  "updatedAt": "2026-12-05T02:31:06.703Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -3247,6 +3247,116 @@
           "folderPath": "C-产品画册&产品色卡_20260706-0355PM/COLOR 色卡",
           "folderToken": "FRLpfSXp7lYAdmdWiDScJ8o2nsv",
           "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/Uw2FbfcayokwGLx50Z5cmGWZnNf"
+        }
+      }
+    },
+    "rv_mx9spwkx_lwthkj": {
+      "id": "rv_mx9spwkx_lwthkj",
+      "status": "pending",
+      "createdAt": "2026-12-05T02:31:00.657Z",
+      "updatedAt": "2026-12-05T02:31:06.461Z",
+      "messageId": "om_x100b7e03385dcca8ce92c2f567d3701",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7e03385dcca8ce92c2f567d3701"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7e033853c8a0b3629b72e1b6251"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "UdfqbF03xolRU2xcmBJc9B9Qnph",
+        "EsiZbXjfMoLu4XxBbcOcEnfPnxq",
+        "ZDG1bbXyToIKvlxVSDLccKqUnDg"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "UdfqbF03xolRU2xcmBJc9B9Qnph",
+          "EsiZbXjfMoLu4XxBbcOcEnfPnxq",
+          "ZDG1bbXyToIKvlxVSDLccKqUnDg"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/H-长沙可孚医疗科技股份有限公司-VRT S静音舱(杨向民)",
+          "fileNames": [
+            "图层 3.jpg",
+            "图层 2.jpg",
+            "图层 1.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 3.jpg",
+              "token": "UdfqbF03xolRU2xcmBJc9B9Qnph",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UdfqbF03xolRU2xcmBJc9B9Qnph"
+            },
+            {
+              "name": "图层 2.jpg",
+              "token": "EsiZbXjfMoLu4XxBbcOcEnfPnxq",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/EsiZbXjfMoLu4XxBbcOcEnfPnxq"
+            },
+            {
+              "name": "图层 1.jpg",
+              "token": "ZDG1bbXyToIKvlxVSDLccKqUnDg",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/ZDG1bbXyToIKvlxVSDLccKqUnDg"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/H-长沙可孚医疗科技股份有限公司-VRT S静音舱(杨向民)",
+            "token": "KUy6fi73blU92fdQwyLc0TlhnQf",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/KUy6fi73blU92fdQwyLc0TlhnQf"
+          },
+          "links": [
+            {
+              "label": "图层 3.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UdfqbF03xolRU2xcmBJc9B9Qnph"
+            },
+            {
+              "label": "图层 2.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/EsiZbXjfMoLu4XxBbcOcEnfPnxq"
+            },
+            {
+              "label": "图层 1.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/ZDG1bbXyToIKvlxVSDLccKqUnDg"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/KUy6fi73blU92fdQwyLc0TlhnQf"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/H-长沙可孚医疗科技股份有限公司-VRT S静音舱(杨向民)",
+          "folderToken": "KUy6fi73blU92fdQwyLc0TlhnQf",
+          "zipNameHint": "H-长沙可孚医疗科技股份有限公司-VRT S静音舱(杨向民)",
+          "files": [
+            {
+              "token": "UdfqbF03xolRU2xcmBJc9B9Qnph",
+              "type": "file",
+              "name": "图层 3.jpg"
+            },
+            {
+              "token": "EsiZbXjfMoLu4XxBbcOcEnfPnxq",
+              "type": "file",
+              "name": "图层 2.jpg"
+            },
+            {
+              "token": "ZDG1bbXyToIKvlxVSDLccKqUnDg",
+              "type": "file",
+              "name": "图层 1.jpg"
+            }
+          ]
         }
       }
     }
