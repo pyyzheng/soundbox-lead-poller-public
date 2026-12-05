@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:35:06.532Z",
+  "updatedAt": "2026-12-05T02:35:20.435Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -3361,6 +3361,206 @@
             },
             {
               "token": "ZDG1bbXyToIKvlxVSDLccKqUnDg",
+              "type": "file",
+              "name": "图层 1.jpg"
+            }
+          ]
+        }
+      }
+    },
+    "rv_mx9sv7ov_bv1jrm": {
+      "id": "rv_mx9sv7ov_bv1jrm",
+      "status": "pending",
+      "createdAt": "2026-12-05T02:35:08.335Z",
+      "updatedAt": "2026-12-05T02:35:20.212Z",
+      "messageId": "om_x100b7e03c8a650a8cefd0b535c8f939",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7e03c8a650a8cefd0b535c8f939"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7e03c8b71ca0b32e282514ce562"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "Ko0ebZdMRoaXgKxECgGc81MbnFh",
+        "NF8LbhcfEoWb0vxngb8c3OC7nwf",
+        "JwCqbR4sRoEhlyxzz0IcEEMHnxe",
+        "V95JbQ9GsoAbipx0UOdcpI0encd",
+        "WIBzbJZVrovqKHxg7X3c0SQrnnf",
+        "XiPcbDT5ZoZCLexr8WfcFsitnLe",
+        "E9HobTgCmo8Btbxr42Eczugtneg",
+        "GU6BbHRTMoyevzxwZBJcMaaYnqd"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "Ko0ebZdMRoaXgKxECgGc81MbnFh",
+          "NF8LbhcfEoWb0vxngb8c3OC7nwf",
+          "JwCqbR4sRoEhlyxzz0IcEEMHnxe",
+          "V95JbQ9GsoAbipx0UOdcpI0encd",
+          "WIBzbJZVrovqKHxg7X3c0SQrnnf",
+          "XiPcbDT5ZoZCLexr8WfcFsitnLe",
+          "E9HobTgCmo8Btbxr42Eczugtneg",
+          "GU6BbHRTMoyevzxwZBJcMaaYnqd"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/G-韶关实验中学体育馆-障板M50(肖宛珊)",
+          "fileNames": [
+            "图层 8.jpg",
+            "图层 7.jpg",
+            "图层 6.jpg",
+            "图层 5.jpg",
+            "图层 4.jpg",
+            "图层 3.jpg",
+            "图层 2.jpg",
+            "图层 1.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 8.jpg",
+              "token": "Ko0ebZdMRoaXgKxECgGc81MbnFh",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Ko0ebZdMRoaXgKxECgGc81MbnFh"
+            },
+            {
+              "name": "图层 7.jpg",
+              "token": "NF8LbhcfEoWb0vxngb8c3OC7nwf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NF8LbhcfEoWb0vxngb8c3OC7nwf"
+            },
+            {
+              "name": "图层 6.jpg",
+              "token": "JwCqbR4sRoEhlyxzz0IcEEMHnxe",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/JwCqbR4sRoEhlyxzz0IcEEMHnxe"
+            },
+            {
+              "name": "图层 5.jpg",
+              "token": "V95JbQ9GsoAbipx0UOdcpI0encd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/V95JbQ9GsoAbipx0UOdcpI0encd"
+            },
+            {
+              "name": "图层 4.jpg",
+              "token": "WIBzbJZVrovqKHxg7X3c0SQrnnf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/WIBzbJZVrovqKHxg7X3c0SQrnnf"
+            },
+            {
+              "name": "图层 3.jpg",
+              "token": "XiPcbDT5ZoZCLexr8WfcFsitnLe",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XiPcbDT5ZoZCLexr8WfcFsitnLe"
+            },
+            {
+              "name": "图层 2.jpg",
+              "token": "E9HobTgCmo8Btbxr42Eczugtneg",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/E9HobTgCmo8Btbxr42Eczugtneg"
+            },
+            {
+              "name": "图层 1.jpg",
+              "token": "GU6BbHRTMoyevzxwZBJcMaaYnqd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/GU6BbHRTMoyevzxwZBJcMaaYnqd"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/G-韶关实验中学体育馆-障板M50(肖宛珊)",
+            "token": "EBTefzKeUlxoQWdOJ9lciU7inmg",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/EBTefzKeUlxoQWdOJ9lciU7inmg"
+          },
+          "links": [
+            {
+              "label": "图层 8.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Ko0ebZdMRoaXgKxECgGc81MbnFh"
+            },
+            {
+              "label": "图层 7.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NF8LbhcfEoWb0vxngb8c3OC7nwf"
+            },
+            {
+              "label": "图层 6.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/JwCqbR4sRoEhlyxzz0IcEEMHnxe"
+            },
+            {
+              "label": "图层 5.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/V95JbQ9GsoAbipx0UOdcpI0encd"
+            },
+            {
+              "label": "图层 4.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/WIBzbJZVrovqKHxg7X3c0SQrnnf"
+            },
+            {
+              "label": "图层 3.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XiPcbDT5ZoZCLexr8WfcFsitnLe"
+            },
+            {
+              "label": "图层 2.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/E9HobTgCmo8Btbxr42Eczugtneg"
+            },
+            {
+              "label": "图层 1.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/GU6BbHRTMoyevzxwZBJcMaaYnqd"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/EBTefzKeUlxoQWdOJ9lciU7inmg"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/G-韶关实验中学体育馆-障板M50(肖宛珊)",
+          "folderToken": "EBTefzKeUlxoQWdOJ9lciU7inmg",
+          "zipNameHint": "G-韶关实验中学体育馆-障板M50(肖宛珊)",
+          "files": [
+            {
+              "token": "Ko0ebZdMRoaXgKxECgGc81MbnFh",
+              "type": "file",
+              "name": "图层 8.jpg"
+            },
+            {
+              "token": "NF8LbhcfEoWb0vxngb8c3OC7nwf",
+              "type": "file",
+              "name": "图层 7.jpg"
+            },
+            {
+              "token": "JwCqbR4sRoEhlyxzz0IcEEMHnxe",
+              "type": "file",
+              "name": "图层 6.jpg"
+            },
+            {
+              "token": "V95JbQ9GsoAbipx0UOdcpI0encd",
+              "type": "file",
+              "name": "图层 5.jpg"
+            },
+            {
+              "token": "WIBzbJZVrovqKHxg7X3c0SQrnnf",
+              "type": "file",
+              "name": "图层 4.jpg"
+            },
+            {
+              "token": "XiPcbDT5ZoZCLexr8WfcFsitnLe",
+              "type": "file",
+              "name": "图层 3.jpg"
+            },
+            {
+              "token": "E9HobTgCmo8Btbxr42Eczugtneg",
+              "type": "file",
+              "name": "图层 2.jpg"
+            },
+            {
+              "token": "GU6BbHRTMoyevzxwZBJcMaaYnqd",
               "type": "file",
               "name": "图层 1.jpg"
             }
