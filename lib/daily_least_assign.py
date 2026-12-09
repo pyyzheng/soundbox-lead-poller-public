@@ -50,6 +50,13 @@ ASIA_ROSTER: tuple[str, ...] = ("Tiya", "Zoe", "Kevin", "Rita")  # 并列时优�
 # 邹盈（Zoe）退出询盘分配，仍保留在计数名单中。
 ASIA_ASSIGNMENT_ROSTER = tuple(name for name in ASIA_ROSTER if name != "Zoe")
 
+# 出差/请假：[start, resume) 不进新单池，resume 当天恢复。上海日历。
+# 队列表「暂停到期日」和代理规则备注用同一个 resume 日，由
+# scripts/resume_assignment_holds.py 在到期后自动启用。
+ASSIGNMENT_PAUSE: dict[str, tuple[date, date]] = {
+    "Rita": (date(2026, 12, 9), date(2026, 12, 14)),
+}
+
 # 人级累计统计对象（Jannice 代理不进最少池，可不计入竞争；仍可统计但不参与选人）
 TRACKED_ASSIGNEES: frozenset[str] = frozenset(ME_ROSTER + ASIA_ROSTER)
 
@@ -218,6 +225,57 @@ def eligible_for_daily_least(fields: dict[str, Any]) -> bool:
     return False
 
 
+def is_assignment_paused(name: str, today: date | None = None) -> bool:
+    """上海日历 [start, resume) 内不接新单。resume 当天视为已恢复。"""
+    window = ASSIGNMENT_PAUSE.get((name or "").strip())
+    if not window:
+        return False
+    today = today or datetime.now(TZ_SHANGHAI).date()
+    start, resume = window
+    return start <= today < resume
+
+
+def assignment_pause_note(name: str) -> str:
+    """写进代理规则备注，到期脚本凭这句话把规则重新启用。"""
+    resume = ASSIGNMENT_PAUSE[(name or "").strip()][1]
+    return f"出差暂停，{resume.isoformat()}自动恢复"
+
+
+def pause_resume_date(name: str) -> date | None:
+    window = ASSIGNMENT_PAUSE.get((name or "").strip())
+    return window[1] if window else None
+
+
+def should_resume_queue_hold(
+    name: str,
+    enabled: str,
+    pause_until: date | None,
+    today: date,
+) -> bool:
+    """只恢复「暂停到期日」正好等于登记恢复日、且当前停用的队列行。"""
+    resume = pause_resume_date(name)
+    if resume is None or pause_until != resume or today < resume:
+        return False
+    return (enabled or "").strip() != "启用"
+
+
+def should_resume_agent_hold(name: str, enabled: str, note: str, today: date) -> bool:
+    """只恢复备注里带本轮暂停标记、且当前停用的代理规则。"""
+    resume = pause_resume_date(name)
+    if resume is None or today < resume:
+        return False
+    if (enabled or "").strip() == "启用":
+        return False
+    return assignment_pause_note(name) in (note or "")
+
+
+def active_assignment_roster(roster: Iterable[str], today: date | None = None) -> tuple[str, ...]:
+    names = tuple(name for name in roster if not is_assignment_paused(name, today))
+    if not names:
+        raise ValueError(f"empty roster after pause filter: {tuple(roster)}")
+    return names
+
+
 def pick_least_assignee(roster: Iterable[str], counts: dict[str, int]) -> str:
     """花名册顺序稳定：累计最小者；并列取花名册更靠前。"""
     best: str | None = None
@@ -274,15 +332,19 @@ def pick_daily_least_assignee(
     queue_key: str,
     counts: dict[str, int],
     public_region: int,
+    today: date | None = None,
 ) -> DailyLeastPickResult | None:
-    """按池选人；公区非代理路径会要求调用方推进区指针。"""
+    """按池选人；公区非代理路径会要求调用方推进区指针。
+
+    today 缺省为上海当天，出差暂停窗口内的人不进候选人。
+    """
     pool = resolve_daily_least_pool(queue_key)
     if pool is None:
         return None
     suffix = queue_key_suffix(queue_key)
 
     if pool == POOL_ME:
-        assignee = pick_least_assignee(ME_ROSTER, counts)
+        assignee = pick_least_assignee(active_assignment_roster(ME_ROSTER, today), counts)
         return DailyLeastPickResult(
             assignee=assignee,
             pool=pool,
@@ -291,7 +353,7 @@ def pick_daily_least_assignee(
         )
 
     if pool == POOL_ASIA:
-        assignee = pick_least_assignee(ASIA_ASSIGNMENT_ROSTER, counts)
+        assignee = pick_least_assignee(active_assignment_roster(ASIA_ASSIGNMENT_ROSTER, today), counts)
         return DailyLeastPickResult(
             assignee=assignee,
             pool=pool,
@@ -301,7 +363,7 @@ def pick_daily_least_assignee(
 
     # PUBLIC
     region = public_region if public_region in (PUBLIC_REGION_ME, PUBLIC_REGION_ASIA) else PUBLIC_REGION_ME
-    roster = roster_for_public_region(region)
+    roster = active_assignment_roster(roster_for_public_region(region), today)
     assignee = pick_least_assignee(roster, counts)
     nxt = next_public_region(region)
     return DailyLeastPickResult(

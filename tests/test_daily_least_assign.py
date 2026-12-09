@@ -150,7 +150,9 @@ class DailyLeastPoolTests(unittest.TestCase):
         self.assertEqual(split["Zoe"]["yesterday"] + split["Zoe"]["today"], 5)
         self.assertEqual(split["Zoe"]["today"], 0)
         totals = totals_from_split(split)
-        pick = pick_daily_least_assignee("谷歌|亚洲区队列", totals, PUBLIC_REGION_ME)
+        pick = pick_daily_least_assignee(
+            "谷歌|亚洲区队列", totals, PUBLIC_REGION_ME, today=date(2026, 9, 15)
+        )
         assert pick is not None
         self.assertEqual(pick.assignee, "Rita")
 
@@ -256,7 +258,10 @@ class DailyLeastPoolTests(unittest.TestCase):
         self.assertEqual(split["Tiya"]["yesterday"] + split["Tiya"]["today"], 4)
         self.assertEqual(split["Tiya"]["today"], 0)
         pick = pick_daily_least_assignee(
-            "谷歌|亚洲区队列", totals_from_split(split), PUBLIC_REGION_ME
+            "谷歌|亚洲区队列",
+            totals_from_split(split),
+            PUBLIC_REGION_ME,
+            today=date(2026, 9, 29),
         )
         assert pick is not None
         self.assertEqual(pick.assignee, "Rita")
@@ -268,6 +273,62 @@ class DailyLeastPoolTests(unittest.TestCase):
         )
         self.assertFalse(
             eligible_for_daily_least(_fields(**{FIELD_QUEUE_ASSIGNEE: "Cathy"}))
+        )
+
+    def test_rita_trip_pause_skips_her_until_resume_day(self):
+        from datetime import date
+
+        from daily_least_assign import is_assignment_paused
+
+        counts = {"Tiya": 5, "Kevin": 5, "Rita": 0, "Zoe": 0, "Gigi": 1, "Cathy": 1}
+        self.assertTrue(is_assignment_paused("Rita", date(2026, 12, 9)))
+        self.assertTrue(is_assignment_paused("Rita", date(2026, 12, 13)))
+        self.assertFalse(is_assignment_paused("Rita", date(2026, 12, 14)))
+        self.assertFalse(is_assignment_paused("Tiya", date(2026, 12, 10)))
+
+        paused = pick_daily_least_assignee(
+            "谷歌|亚洲区队列", counts, PUBLIC_REGION_ME, today=date(2026, 12, 10)
+        )
+        assert paused is not None
+        self.assertEqual(paused.assignee, "Tiya")
+
+        public = pick_daily_least_assignee(
+            "谷歌|南美非洲公区队列", counts, PUBLIC_REGION_ASIA, today=date(2026, 12, 10)
+        )
+        assert public is not None
+        self.assertEqual(public.assignee, "Tiya")
+
+        resumed = pick_daily_least_assignee(
+            "谷歌|亚洲区队列", counts, PUBLIC_REGION_ME, today=date(2026, 12, 14)
+        )
+        assert resumed is not None
+        self.assertEqual(resumed.assignee, "Rita")
+
+        from daily_least_assign import (
+            assignment_pause_note,
+            should_resume_agent_hold,
+            should_resume_queue_hold,
+        )
+
+        note = assignment_pause_note("Rita")
+        self.assertEqual(note, "出差暂停，2026-12-14自动恢复")
+        self.assertFalse(
+            should_resume_queue_hold("Rita", "停用", date(2026, 12, 14), date(2026, 12, 13))
+        )
+        self.assertTrue(
+            should_resume_queue_hold("Rita", "停用", date(2026, 12, 14), date(2026, 12, 14))
+        )
+        self.assertFalse(
+            should_resume_queue_hold("Rita", "停用", None, date(2026, 12, 14))
+        )
+        self.assertFalse(
+            should_resume_agent_hold("Rita", "停用", note, date(2026, 12, 13))
+        )
+        self.assertTrue(
+            should_resume_agent_hold("Rita", "停用", note, date(2026, 12, 14))
+        )
+        self.assertFalse(
+            should_resume_agent_hold("Rita", "启用", note, date(2026, 12, 14))
         )
 
     def test_next_public_region(self):

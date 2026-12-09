@@ -73,6 +73,14 @@ jobs:
           FIX_ANOMALY_DRY_RUN: ${{ inputs.dry_run || 'false' }}
           FIX_ANOMALY_RECENT_HOURS: "24"
         run: python3 scripts/fix_assignment_anomalies.py
+      - name: Resume expired assignment holds
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
+          FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
+          ASSIGN_PAUSE_RESUME_DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: python3 scripts/resume_assignment_holds.py
       - name: Run assignment unblock
         env:
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
