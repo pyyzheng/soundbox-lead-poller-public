@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:29:53.096Z",
+  "updatedAt": "2026-12-15T11:29:59.420Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -942,6 +942,76 @@
       "publishRequestedAt": "2026-12-05T03:16:45.917Z",
       "publishClaimOwner": "47472353814",
       "publishClaimedAt": "2026-12-05T03:17:17.113Z"
+    },
+    "rv_mxomdgs3_f8r9f7": {
+      "id": "rv_mxomdgs3_f8r9f7",
+      "status": "pending",
+      "createdAt": "2026-12-15T11:29:55.251Z",
+      "updatedAt": "2026-12-15T11:29:59.137Z",
+      "messageId": "om_x100b7d2605940ca4c0613796dadc7a7",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d2605940ca4c0613796dadc7a7"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d2605a4b4a4c1b31adbf803a52"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "PFqEbbMg1oH0h9xON8Nc5mchn4c"
+      ],
+      "spec": {
+        "kind": "file",
+        "tokens": [
+          "PFqEbbMg1oH0h9xON8Nc5mchn4c"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
+          "fileNames": [
+            "家居空间降噪解决方案画册20261215.pdf"
+          ],
+          "files": [
+            {
+              "name": "家居空间降噪解决方案画册20261215.pdf",
+              "token": "PFqEbbMg1oH0h9xON8Nc5mchn4c",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PFqEbbMg1oH0h9xON8Nc5mchn4c"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM",
+            "token": "YYFCfwjMMley4md1SMgcPLvznEb",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+          },
+          "links": [
+            {
+              "label": "家居空间降噪解决方案画册20261215.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PFqEbbMg1oH0h9xON8Nc5mchn4c"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+            }
+          ]
+        },
+        "payload": {
+          "fileToken": "PFqEbbMg1oH0h9xON8Nc5mchn4c",
+          "fileType": "file",
+          "reason": "文件夹有新上传/新建",
+          "titleHint": "家居空间降噪解决方案画册20261215.pdf",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
+          "folderToken": "YYFCfwjMMley4md1SMgcPLvznEb",
+          "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/PFqEbbMg1oH0h9xON8Nc5mchn4c"
+        }
+      }
     }
   }
 }
