@@ -95,6 +95,9 @@ async function main() {
 
   console.log(`[loop] done cycles=${cycles} notified=${totalNotified} state=${statePath}`);
   console.log(`[loop] final state: ${stateDigest(state)}`);
+  // 审核 WebSocket 会占住事件循环。不退出的话 Actions 会一直挂到 timeout，
+  // job 被取消，接力步骤被跳过，监听就断了。
+  process.exit(0);
 }
 
 function sleep(ms) {
