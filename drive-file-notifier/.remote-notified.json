@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:06:31.854Z",
+  "updatedAt": "2026-12-17T07:06:56.717Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -1791,9 +1791,9 @@
     },
     "rv_mxr6jlyc_ftmtid": {
       "id": "rv_mxr6jlyc_ftmtid",
-      "status": "pending",
+      "status": "sending",
       "createdAt": "2026-12-17T06:30:06.564Z",
-      "updatedAt": "2026-12-17T06:30:25.453Z",
+      "updatedAt": "2026-12-17T07:06:56.717Z",
       "messageId": "om_x100b7d0c5934dcb0b19c4f2d00bddf4",
       "messages": [
         {
@@ -1807,7 +1807,7 @@
           "messageId": "om_x100b7d0c56c664b8cfe72e88e5e96e2"
         }
       ],
-      "decidedByName": "",
+      "decidedByName": "米拉",
       "error": "",
       "groupSent": false,
       "tokens": [
@@ -2005,7 +2005,8 @@
             }
           ]
         }
-      }
+      },
+      "publishRequestedAt": "2026-12-17T07:06:56.717Z"
     },
     "rv_mxr6kkve_xk8un9": {
       "id": "rv_mxr6kkve_xk8un9",
