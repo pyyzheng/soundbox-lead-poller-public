@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:07:26.806Z",
+  "updatedAt": "2026-12-17T07:07:28.033Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -1795,7 +1795,7 @@
       "id": "rv_mxr6jlyc_ftmtid",
       "status": "sending",
       "createdAt": "2026-12-17T06:30:06.564Z",
-      "updatedAt": "2026-12-17T07:07:26.806Z",
+      "updatedAt": "2026-12-17T07:07:27.864Z",
       "messageId": "om_x100b7d0c5934dcb0b19c4f2d00bddf4",
       "messages": [
         {
@@ -2010,7 +2010,7 @@
       },
       "publishRequestedAt": "2026-12-17T07:06:56.717Z",
       "publishClaimOwner": "49997795328",
-      "publishClaimedAt": "2026-12-17T07:07:26.806Z"
+      "publishClaimedAt": "2026-12-17T07:07:27.864Z"
     },
     "rv_mxr6kkve_xk8un9": {
       "id": "rv_mxr6kkve_xk8un9",
