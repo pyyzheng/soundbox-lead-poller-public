@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:29:32.287Z",
+  "updatedAt": "2026-12-17T06:29:40.920Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -1673,6 +1673,98 @@
               "token": "IhpibRCiDo4TCqxjH5IcWElanbf",
               "type": "file",
               "name": "图层 1.jpg"
+            }
+          ]
+        }
+      }
+    },
+    "rv_mxr6ix6c_0vps9b": {
+      "id": "rv_mxr6ix6c_0vps9b",
+      "status": "pending",
+      "createdAt": "2026-12-17T06:29:34.452Z",
+      "updatedAt": "2026-12-17T06:29:40.574Z",
+      "messageId": "om_x100b7d0c5be75ca0b1a53e0e657175c",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d0c5be75ca0b1a53e0e657175c"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d0c5bf088b0b2acdf1e296d335"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "Km9dbeBtOoDrRzx78gocVhHRnsh",
+        "W365b6Gshos4IQxeC05cAAzSnuf"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "Km9dbeBtOoDrRzx78gocVhHRnsh",
+          "W365b6Gshos4IQxeC05cAAzSnuf"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京航空航天大学-图书馆-SR静音舱、家居舱(袁娅虹)",
+          "fileNames": [
+            "图层 15.jpg",
+            "图层 16.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 15.jpg",
+              "token": "Km9dbeBtOoDrRzx78gocVhHRnsh",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Km9dbeBtOoDrRzx78gocVhHRnsh"
+            },
+            {
+              "name": "图层 16.jpg",
+              "token": "W365b6Gshos4IQxeC05cAAzSnuf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/W365b6Gshos4IQxeC05cAAzSnuf"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京航空航天大学-图书馆-SR静音舱、家居舱(袁娅虹)",
+            "token": "OHTefk5sTlD7Xwd9kjhcFzNbnmd",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/OHTefk5sTlD7Xwd9kjhcFzNbnmd"
+          },
+          "links": [
+            {
+              "label": "图层 15.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Km9dbeBtOoDrRzx78gocVhHRnsh"
+            },
+            {
+              "label": "图层 16.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/W365b6Gshos4IQxeC05cAAzSnuf"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/OHTefk5sTlD7Xwd9kjhcFzNbnmd"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京航空航天大学-图书馆-SR静音舱、家居舱(袁娅虹)",
+          "folderToken": "OHTefk5sTlD7Xwd9kjhcFzNbnmd",
+          "zipNameHint": "B-北京航空航天大学-图书馆-SR静音舱、家居舱(袁娅虹)",
+          "files": [
+            {
+              "token": "Km9dbeBtOoDrRzx78gocVhHRnsh",
+              "type": "file",
+              "name": "图层 15.jpg"
+            },
+            {
+              "token": "W365b6Gshos4IQxeC05cAAzSnuf",
+              "type": "file",
+              "name": "图层 16.jpg"
             }
           ]
         }
