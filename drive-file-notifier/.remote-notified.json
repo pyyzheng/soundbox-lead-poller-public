@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:30:04.316Z",
+  "updatedAt": "2026-12-17T06:30:25.783Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -1774,6 +1774,224 @@
               "token": "W365b6Gshos4IQxeC05cAAzSnuf",
               "type": "file",
               "name": "图层 16.jpg"
+            }
+          ]
+        }
+      }
+    },
+    "rv_mxr6jlyc_ftmtid": {
+      "id": "rv_mxr6jlyc_ftmtid",
+      "status": "pending",
+      "createdAt": "2026-12-17T06:30:06.564Z",
+      "updatedAt": "2026-12-17T06:30:25.453Z",
+      "messageId": "om_x100b7d0c5934dcb0b19c4f2d00bddf4",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d0c5934dcb0b19c4f2d00bddf4"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d0c56c664b8cfe72e88e5e96e2"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
+        "PHI9bdIGXomIsuxYN1kcMFKZnLb",
+        "FhtqbQr2zo7WbTxgxIock50FnNh",
+        "UuNgbfIhCoSBAaxyQl1colZxn6g",
+        "UrN3bto2eo6S5vx3sXKcpRZRnJf",
+        "NLjQbRETqo6wMlx0vIac38jknzd",
+        "G7ZgbAUiPoQZAqxadDIchfecnWg",
+        "VXL8bUpvGoDTbFxjSTlczTzInch",
+        "Iy4kbtigRoWn05xUJO6cFYZ4nlA"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
+          "PHI9bdIGXomIsuxYN1kcMFKZnLb",
+          "FhtqbQr2zo7WbTxgxIock50FnNh",
+          "UuNgbfIhCoSBAaxyQl1colZxn6g",
+          "UrN3bto2eo6S5vx3sXKcpRZRnJf",
+          "NLjQbRETqo6wMlx0vIac38jknzd",
+          "G7ZgbAUiPoQZAqxadDIchfecnWg",
+          "VXL8bUpvGoDTbFxjSTlczTzInch",
+          "Iy4kbtigRoWn05xUJO6cFYZ4nlA"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
+          "fileNames": [
+            "图层 9.jpg",
+            "图层 8.jpg",
+            "图层 7.jpg",
+            "图层 6.jpg",
+            "图层 5.jpg",
+            "图层 4.jpg",
+            "图层 3.jpg",
+            "图层 2.jpg",
+            "图层 1.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 9.jpg",
+              "token": "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NuBIbnTyQoZwGtxhvXfcnA1DnNe"
+            },
+            {
+              "name": "图层 8.jpg",
+              "token": "PHI9bdIGXomIsuxYN1kcMFKZnLb",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PHI9bdIGXomIsuxYN1kcMFKZnLb"
+            },
+            {
+              "name": "图层 7.jpg",
+              "token": "FhtqbQr2zo7WbTxgxIock50FnNh",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FhtqbQr2zo7WbTxgxIock50FnNh"
+            },
+            {
+              "name": "图层 6.jpg",
+              "token": "UuNgbfIhCoSBAaxyQl1colZxn6g",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UuNgbfIhCoSBAaxyQl1colZxn6g"
+            },
+            {
+              "name": "图层 5.jpg",
+              "token": "UrN3bto2eo6S5vx3sXKcpRZRnJf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UrN3bto2eo6S5vx3sXKcpRZRnJf"
+            },
+            {
+              "name": "图层 4.jpg",
+              "token": "NLjQbRETqo6wMlx0vIac38jknzd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NLjQbRETqo6wMlx0vIac38jknzd"
+            },
+            {
+              "name": "图层 3.jpg",
+              "token": "G7ZgbAUiPoQZAqxadDIchfecnWg",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G7ZgbAUiPoQZAqxadDIchfecnWg"
+            },
+            {
+              "name": "图层 2.jpg",
+              "token": "VXL8bUpvGoDTbFxjSTlczTzInch",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/VXL8bUpvGoDTbFxjSTlczTzInch"
+            },
+            {
+              "name": "图层 1.jpg",
+              "token": "Iy4kbtigRoWn05xUJO6cFYZ4nlA",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Iy4kbtigRoWn05xUJO6cFYZ4nlA"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
+            "token": "MeCOf38L2lfVwNd02J8cdt7LnId",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/MeCOf38L2lfVwNd02J8cdt7LnId"
+          },
+          "links": [
+            {
+              "label": "图层 9.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NuBIbnTyQoZwGtxhvXfcnA1DnNe"
+            },
+            {
+              "label": "图层 8.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PHI9bdIGXomIsuxYN1kcMFKZnLb"
+            },
+            {
+              "label": "图层 7.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FhtqbQr2zo7WbTxgxIock50FnNh"
+            },
+            {
+              "label": "图层 6.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UuNgbfIhCoSBAaxyQl1colZxn6g"
+            },
+            {
+              "label": "图层 5.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UrN3bto2eo6S5vx3sXKcpRZRnJf"
+            },
+            {
+              "label": "图层 4.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NLjQbRETqo6wMlx0vIac38jknzd"
+            },
+            {
+              "label": "图层 3.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G7ZgbAUiPoQZAqxadDIchfecnWg"
+            },
+            {
+              "label": "图层 2.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/VXL8bUpvGoDTbFxjSTlczTzInch"
+            },
+            {
+              "label": "图层 1.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Iy4kbtigRoWn05xUJO6cFYZ4nlA"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/MeCOf38L2lfVwNd02J8cdt7LnId"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
+          "folderToken": "MeCOf38L2lfVwNd02J8cdt7LnId",
+          "zipNameHint": "B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
+          "files": [
+            {
+              "token": "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
+              "type": "file",
+              "name": "图层 9.jpg"
+            },
+            {
+              "token": "PHI9bdIGXomIsuxYN1kcMFKZnLb",
+              "type": "file",
+              "name": "图层 8.jpg"
+            },
+            {
+              "token": "FhtqbQr2zo7WbTxgxIock50FnNh",
+              "type": "file",
+              "name": "图层 7.jpg"
+            },
+            {
+              "token": "UuNgbfIhCoSBAaxyQl1colZxn6g",
+              "type": "file",
+              "name": "图层 6.jpg"
+            },
+            {
+              "token": "UrN3bto2eo6S5vx3sXKcpRZRnJf",
+              "type": "file",
+              "name": "图层 5.jpg"
+            },
+            {
+              "token": "NLjQbRETqo6wMlx0vIac38jknzd",
+              "type": "file",
+              "name": "图层 4.jpg"
+            },
+            {
+              "token": "G7ZgbAUiPoQZAqxadDIchfecnWg",
+              "type": "file",
+              "name": "图层 3.jpg"
+            },
+            {
+              "token": "VXL8bUpvGoDTbFxjSTlczTzInch",
+              "type": "file",
+              "name": "图层 2.jpg"
+            },
+            {
+              "token": "Iy4kbtigRoWn05xUJO6cFYZ4nlA",
+              "type": "file",
+              "name": "图层 1.jpg"
             }
           ]
         }
