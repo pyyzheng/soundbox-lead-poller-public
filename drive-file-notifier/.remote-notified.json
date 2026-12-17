@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:07:29.848Z",
+  "updatedAt": "2026-12-17T04:07:41.111Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -1198,6 +1198,152 @@
             },
             {
               "token": "TbrDbm0BBoyIL5xOm7jc3gdknhg",
+              "type": "file",
+              "name": "图层 1.jpg"
+            }
+          ]
+        }
+      }
+    },
+    "rv_mxr1g902_uzgyzk": {
+      "id": "rv_mxr1g902_uzgyzk",
+      "status": "pending",
+      "createdAt": "2026-12-17T04:07:31.730Z",
+      "updatedAt": "2026-12-17T04:07:40.949Z",
+      "messageId": "om_x100b7d024e7a28a4b2cd3a9232c9c60",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d024e7a28a4b2cd3a9232c9c60"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d024e0b88acb0e3aee00ad7e96"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "BLFMblJPJohDpGxa3qpcwf76nQc",
+        "Z4w6bbSeioiH4PxncHvc4oLmn8c",
+        "QC4hbJRCTozuNMxJJTZcN3xjnpe",
+        "X6FEblndKoiEVoxQh3Uc4IJunKh",
+        "KTY4bHcqMoyr3lxyXHwcDPVengb"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "BLFMblJPJohDpGxa3qpcwf76nQc",
+          "Z4w6bbSeioiH4PxncHvc4oLmn8c",
+          "QC4hbJRCTozuNMxJJTZcN3xjnpe",
+          "X6FEblndKoiEVoxQh3Uc4IJunKh",
+          "KTY4bHcqMoyr3lxyXHwcDPVengb"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/S-上海风卡游戏有限公司-VRT、家具舱(徐佳琪)",
+          "fileNames": [
+            "图层 5.jpg",
+            "图层 4.jpg",
+            "图层 3.jpg",
+            "图层 2.jpg",
+            "图层 1.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 5.jpg",
+              "token": "BLFMblJPJohDpGxa3qpcwf76nQc",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/BLFMblJPJohDpGxa3qpcwf76nQc"
+            },
+            {
+              "name": "图层 4.jpg",
+              "token": "Z4w6bbSeioiH4PxncHvc4oLmn8c",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Z4w6bbSeioiH4PxncHvc4oLmn8c"
+            },
+            {
+              "name": "图层 3.jpg",
+              "token": "QC4hbJRCTozuNMxJJTZcN3xjnpe",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/QC4hbJRCTozuNMxJJTZcN3xjnpe"
+            },
+            {
+              "name": "图层 2.jpg",
+              "token": "X6FEblndKoiEVoxQh3Uc4IJunKh",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/X6FEblndKoiEVoxQh3Uc4IJunKh"
+            },
+            {
+              "name": "图层 1.jpg",
+              "token": "KTY4bHcqMoyr3lxyXHwcDPVengb",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/KTY4bHcqMoyr3lxyXHwcDPVengb"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/S-上海风卡游戏有限公司-VRT、家具舱(徐佳琪)",
+            "token": "ZpuJf3JA0lzcTbdxxFQcjeMDndg",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/ZpuJf3JA0lzcTbdxxFQcjeMDndg"
+          },
+          "links": [
+            {
+              "label": "图层 5.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/BLFMblJPJohDpGxa3qpcwf76nQc"
+            },
+            {
+              "label": "图层 4.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Z4w6bbSeioiH4PxncHvc4oLmn8c"
+            },
+            {
+              "label": "图层 3.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/QC4hbJRCTozuNMxJJTZcN3xjnpe"
+            },
+            {
+              "label": "图层 2.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/X6FEblndKoiEVoxQh3Uc4IJunKh"
+            },
+            {
+              "label": "图层 1.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/KTY4bHcqMoyr3lxyXHwcDPVengb"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/ZpuJf3JA0lzcTbdxxFQcjeMDndg"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/S-上海风卡游戏有限公司-VRT、家具舱(徐佳琪)",
+          "folderToken": "ZpuJf3JA0lzcTbdxxFQcjeMDndg",
+          "zipNameHint": "S-上海风卡游戏有限公司-VRT、家具舱(徐佳琪)",
+          "files": [
+            {
+              "token": "BLFMblJPJohDpGxa3qpcwf76nQc",
+              "type": "file",
+              "name": "图层 5.jpg"
+            },
+            {
+              "token": "Z4w6bbSeioiH4PxncHvc4oLmn8c",
+              "type": "file",
+              "name": "图层 4.jpg"
+            },
+            {
+              "token": "QC4hbJRCTozuNMxJJTZcN3xjnpe",
+              "type": "file",
+              "name": "图层 3.jpg"
+            },
+            {
+              "token": "X6FEblndKoiEVoxQh3Uc4IJunKh",
+              "type": "file",
+              "name": "图层 2.jpg"
+            },
+            {
+              "token": "KTY4bHcqMoyr3lxyXHwcDPVengb",
               "type": "file",
               "name": "图层 1.jpg"
             }
