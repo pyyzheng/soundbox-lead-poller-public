@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:13:56.344Z",
+  "updatedAt": "2026-12-19T02:14:02.802Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -2325,6 +2325,98 @@
               "token": "UvcIbQ31eoReHzxImH6cBknCnQd",
               "type": "file",
               "name": "EQ4 三折页 20261130.pdf"
+            }
+          ]
+        }
+      }
+    },
+    "rv_mxts9x04_ddi1bd": {
+      "id": "rv_mxts9x04_ddi1bd",
+      "status": "pending",
+      "createdAt": "2026-12-19T02:13:58.228Z",
+      "updatedAt": "2026-12-19T02:14:02.545Z",
+      "messageId": "om_x100b7d6ac858d8a4de2bfcd502aeaf2",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d6ac858d8a4de2bfcd502aeaf2"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d6ac86ce8b0dc4f48cd2f329c6"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "HhVObCRiYo5EKKxrLnIcg4udnbf",
+        "Qvp7bLBPTocB4ux1rUYcfLLFnug"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "HhVObCRiYo5EKKxrLnIcg4udnbf",
+          "Qvp7bLBPTocB4ux1rUYcfLLFnug"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/OFF隔声降噪 - 单款产品系列折页",
+          "fileNames": [
+            "排水管阻尼隔声片20261130.pdf",
+            "聚碳阻尼减振隔声毡20261203.pdf"
+          ],
+          "files": [
+            {
+              "name": "排水管阻尼隔声片20261130.pdf",
+              "token": "HhVObCRiYo5EKKxrLnIcg4udnbf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HhVObCRiYo5EKKxrLnIcg4udnbf"
+            },
+            {
+              "name": "聚碳阻尼减振隔声毡20261203.pdf",
+              "token": "Qvp7bLBPTocB4ux1rUYcfLLFnug",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Qvp7bLBPTocB4ux1rUYcfLLFnug"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM/OFF隔声降噪 - 单款产品系列折页",
+            "token": "DZ1afmlZ8llurNdqv65cggUenRT",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/DZ1afmlZ8llurNdqv65cggUenRT"
+          },
+          "links": [
+            {
+              "label": "排水管阻尼隔声片20261130.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HhVObCRiYo5EKKxrLnIcg4udnbf"
+            },
+            {
+              "label": "聚碳阻尼减振隔声毡20261203.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Qvp7bLBPTocB4ux1rUYcfLLFnug"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/DZ1afmlZ8llurNdqv65cggUenRT"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "C-产品画册&产品色卡_20260706-0355PM/OFF隔声降噪 - 单款产品系列折页",
+          "folderToken": "DZ1afmlZ8llurNdqv65cggUenRT",
+          "zipNameHint": "OFF隔声降噪 - 单款产品系列折页",
+          "files": [
+            {
+              "token": "HhVObCRiYo5EKKxrLnIcg4udnbf",
+              "type": "file",
+              "name": "排水管阻尼隔声片20261130.pdf"
+            },
+            {
+              "token": "Qvp7bLBPTocB4ux1rUYcfLLFnug",
+              "type": "file",
+              "name": "聚碳阻尼减振隔声毡20261203.pdf"
             }
           ]
         }
