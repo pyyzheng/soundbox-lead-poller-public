@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:17:26.648Z",
+  "updatedAt": "2026-12-19T05:17:33.136Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -2104,6 +2104,76 @@
               "name": "聚碳阻尼减振隔声毡20261203.pdf"
             }
           ]
+        }
+      }
+    },
+    "rv_mxtytwxg_m6ymfr": {
+      "id": "rv_mxtytwxg_m6ymfr",
+      "status": "pending",
+      "createdAt": "2026-12-19T05:17:28.948Z",
+      "updatedAt": "2026-12-19T05:17:32.809Z",
+      "messageId": "om_x100b7d557878b4a8b3c3b01d6141a2f",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d557878b4a8b3c3b01d6141a2f"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d55780e54b0b3939f5928e5d84"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "BOgFbmR0CoHi9wxJNJpcI1vDnJb"
+      ],
+      "spec": {
+        "kind": "file",
+        "tokens": [
+          "BOgFbmR0CoHi9wxJNJpcI1vDnJb"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
+          "fileNames": [
+            "OFF隔声降噪系统画册20261219.pdf"
+          ],
+          "files": [
+            {
+              "name": "OFF隔声降噪系统画册20261219.pdf",
+              "token": "BOgFbmR0CoHi9wxJNJpcI1vDnJb",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/BOgFbmR0CoHi9wxJNJpcI1vDnJb"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM",
+            "token": "YYFCfwjMMley4md1SMgcPLvznEb",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+          },
+          "links": [
+            {
+              "label": "OFF隔声降噪系统画册20261219.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/BOgFbmR0CoHi9wxJNJpcI1vDnJb"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+            }
+          ]
+        },
+        "payload": {
+          "fileToken": "BOgFbmR0CoHi9wxJNJpcI1vDnJb",
+          "fileType": "file",
+          "reason": "文件夹有新上传/新建",
+          "titleHint": "OFF隔声降噪系统画册20261219.pdf",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
+          "folderToken": "YYFCfwjMMley4md1SMgcPLvznEb",
+          "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/BOgFbmR0CoHi9wxJNJpcI1vDnJb"
         }
       }
     }
