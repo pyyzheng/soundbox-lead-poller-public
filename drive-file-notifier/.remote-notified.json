@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:13:45.513Z",
+  "updatedAt": "2026-12-19T02:13:51.811Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -2233,6 +2233,98 @@
           "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
           "folderToken": "YYFCfwjMMley4md1SMgcPLvznEb",
           "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/RscxbBfaFoj6NtxbLgdcuWSZnic"
+        }
+      }
+    },
+    "rv_mxts9ol9_hvo0ca": {
+      "id": "rv_mxts9ol9_hvo0ca",
+      "status": "pending",
+      "createdAt": "2026-12-19T02:13:47.325Z",
+      "updatedAt": "2026-12-19T02:13:51.562Z",
+      "messageId": "om_x100b7d6acb280cacc2742ef5c1c9017",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d6acb280cacc2742ef5c1c9017"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d6acb3c48acdd2315aace36340"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "XG3qbn585o326rx1z07cy37onih",
+        "UvcIbQ31eoReHzxImH6cBknCnQd"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "XG3qbn585o326rx1z07cy37onih",
+          "UvcIbQ31eoReHzxImH6cBknCnQd"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/便捷建声 - 单款产品系列折页",
+          "fileNames": [
+            "EQ5（QH+RH型号薄款）  三折页 20261216.pdf",
+            "EQ4 三折页 20261130.pdf"
+          ],
+          "files": [
+            {
+              "name": "EQ5（QH+RH型号薄款）  三折页 20261216.pdf",
+              "token": "XG3qbn585o326rx1z07cy37onih",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XG3qbn585o326rx1z07cy37onih"
+            },
+            {
+              "name": "EQ4 三折页 20261130.pdf",
+              "token": "UvcIbQ31eoReHzxImH6cBknCnQd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UvcIbQ31eoReHzxImH6cBknCnQd"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM/便捷建声 - 单款产品系列折页",
+            "token": "ILqvfdQhXlBVb4dCQGicTpYTnoe",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/ILqvfdQhXlBVb4dCQGicTpYTnoe"
+          },
+          "links": [
+            {
+              "label": "EQ5（QH+RH型号薄款）  三折页 20261216.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XG3qbn585o326rx1z07cy37onih"
+            },
+            {
+              "label": "EQ4 三折页 20261130.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UvcIbQ31eoReHzxImH6cBknCnQd"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/ILqvfdQhXlBVb4dCQGicTpYTnoe"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "C-产品画册&产品色卡_20260706-0355PM/便捷建声 - 单款产品系列折页",
+          "folderToken": "ILqvfdQhXlBVb4dCQGicTpYTnoe",
+          "zipNameHint": "便捷建声 - 单款产品系列折页",
+          "files": [
+            {
+              "token": "XG3qbn585o326rx1z07cy37onih",
+              "type": "file",
+              "name": "EQ5（QH+RH型号薄款）  三折页 20261216.pdf"
+            },
+            {
+              "token": "UvcIbQ31eoReHzxImH6cBknCnQd",
+              "type": "file",
+              "name": "EQ4 三折页 20261130.pdf"
+            }
+          ]
         }
       }
     }
