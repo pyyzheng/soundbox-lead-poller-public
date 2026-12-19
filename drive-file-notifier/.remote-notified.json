@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:13:31.971Z",
+  "updatedAt": "2026-12-19T02:13:37.542Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -2163,6 +2163,76 @@
       "publishRequestedAt": "2026-12-17T07:07:04.177Z",
       "publishClaimOwner": "49997810849",
       "publishClaimedAt": "2026-12-17T07:07:33.563Z"
+    },
+    "rv_mxts9eai_c4x9kc": {
+      "id": "rv_mxts9eai_c4x9kc",
+      "status": "pending",
+      "createdAt": "2026-12-19T02:13:33.978Z",
+      "updatedAt": "2026-12-19T02:13:37.286Z",
+      "messageId": "om_x100b7d6acbcdecacdc4fa96fef2619e",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d6acbcdecacdc4fa96fef2619e"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d6acbc160a8dc30515027c9d56"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "RscxbBfaFoj6NtxbLgdcuWSZnic"
+      ],
+      "spec": {
+        "kind": "file",
+        "tokens": [
+          "RscxbBfaFoj6NtxbLgdcuWSZnic"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
+          "fileNames": [
+            "工程建声系统画册20261218.pdf"
+          ],
+          "files": [
+            {
+              "name": "工程建声系统画册20261218.pdf",
+              "token": "RscxbBfaFoj6NtxbLgdcuWSZnic",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/RscxbBfaFoj6NtxbLgdcuWSZnic"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM",
+            "token": "YYFCfwjMMley4md1SMgcPLvznEb",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+          },
+          "links": [
+            {
+              "label": "工程建声系统画册20261218.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/RscxbBfaFoj6NtxbLgdcuWSZnic"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+            }
+          ]
+        },
+        "payload": {
+          "fileToken": "RscxbBfaFoj6NtxbLgdcuWSZnic",
+          "fileType": "file",
+          "reason": "文件夹有新上传/新建",
+          "titleHint": "工程建声系统画册20261218.pdf",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
+          "folderToken": "YYFCfwjMMley4md1SMgcPLvznEb",
+          "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/RscxbBfaFoj6NtxbLgdcuWSZnic"
+        }
+      }
     }
   }
 }
