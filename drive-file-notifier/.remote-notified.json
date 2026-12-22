@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:49:35.296Z",
+  "updatedAt": "2026-12-22T08:49:42.594Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -2176,6 +2176,98 @@
           "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
           "folderToken": "YYFCfwjMMley4md1SMgcPLvznEb",
           "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/BOgFbmR0CoHi9wxJNJpcI1vDnJb"
+        }
+      }
+    },
+    "rv_mxygqa90_exlstk": {
+      "id": "rv_mxygqa90_exlstk",
+      "status": "pending",
+      "createdAt": "2026-12-22T08:49:37.380Z",
+      "updatedAt": "2026-12-22T08:49:42.327Z",
+      "messageId": "om_x100b7d97d481fcb4b25c5a23a2f9035",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7d97d481fcb4b25c5a23a2f9035"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7d97d4960080b0ba40643392ce5"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "IZREbyHtxo9jY0xT1jgcy4dgnth",
+        "ZxYjb50zEot03uxCEt9cveKVnOf"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "IZREbyHtxo9jY0xT1jgcy4dgnth",
+          "ZxYjb50zEot03uxCEt9cveKVnOf"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM",
+          "fileNames": [
+            "VRT POD画册20261221(中文版）.pdf",
+            "ART POD画册20261221(中文版).pdf"
+          ],
+          "files": [
+            {
+              "name": "VRT POD画册20261221(中文版）.pdf",
+              "token": "IZREbyHtxo9jY0xT1jgcy4dgnth",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/IZREbyHtxo9jY0xT1jgcy4dgnth"
+            },
+            {
+              "name": "ART POD画册20261221(中文版).pdf",
+              "token": "ZxYjb50zEot03uxCEt9cveKVnOf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/ZxYjb50zEot03uxCEt9cveKVnOf"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM",
+            "token": "YYFCfwjMMley4md1SMgcPLvznEb",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+          },
+          "links": [
+            {
+              "label": "VRT POD画册20261221(中文版）.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/IZREbyHtxo9jY0xT1jgcy4dgnth"
+            },
+            {
+              "label": "ART POD画册20261221(中文版).pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/ZxYjb50zEot03uxCEt9cveKVnOf"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/YYFCfwjMMley4md1SMgcPLvznEb"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "C-产品画册&产品色卡_20260706-0355PM",
+          "folderToken": "YYFCfwjMMley4md1SMgcPLvznEb",
+          "zipNameHint": "C-产品画册&产品色卡_20260706-0355PM",
+          "files": [
+            {
+              "token": "IZREbyHtxo9jY0xT1jgcy4dgnth",
+              "type": "file",
+              "name": "VRT POD画册20261221(中文版）.pdf"
+            },
+            {
+              "token": "ZxYjb50zEot03uxCEt9cveKVnOf",
+              "type": "file",
+              "name": "ART POD画册20261221(中文版).pdf"
+            }
+          ]
         }
       }
     }
