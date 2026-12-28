@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:55:27.767Z",
+  "updatedAt": "2026-12-28T08:55:33.737Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -2340,6 +2340,76 @@
           "folderPath": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
           "folderToken": "DZ1afmlZ8llurNdqv65cggUenRT",
           "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/Put6bnil3ooU7xxmzfgcF2D1n9e"
+        }
+      }
+    },
+    "rv_my71ky33_qxayv6": {
+      "id": "rv_my71ky33_qxayv6",
+      "status": "pending",
+      "createdAt": "2026-12-28T08:55:29.679Z",
+      "updatedAt": "2026-12-28T08:55:33.553Z",
+      "messageId": "om_x100b7c160ef378bcb02747ca7aaa742",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7c160ef378bcb02747ca7aaa742"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7c160e82ac40b29eb4d7a595b7d"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "YJukb2EJSoz9XYxTE3rcR9XGnqg"
+      ],
+      "spec": {
+        "kind": "file",
+        "tokens": [
+          "YJukb2EJSoz9XYxTE3rcR9XGnqg"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
+          "fileNames": [
+            "排水管阻尼隔声片20261130.pdf"
+          ],
+          "files": [
+            {
+              "name": "排水管阻尼隔声片20261130.pdf",
+              "token": "YJukb2EJSoz9XYxTE3rcR9XGnqg",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YJukb2EJSoz9XYxTE3rcR9XGnqg"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
+            "token": "DZ1afmlZ8llurNdqv65cggUenRT",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/DZ1afmlZ8llurNdqv65cggUenRT"
+          },
+          "links": [
+            {
+              "label": "排水管阻尼隔声片20261130.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YJukb2EJSoz9XYxTE3rcR9XGnqg"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/DZ1afmlZ8llurNdqv65cggUenRT"
+            }
+          ]
+        },
+        "payload": {
+          "fileToken": "YJukb2EJSoz9XYxTE3rcR9XGnqg",
+          "fileType": "file",
+          "reason": "文件夹有新上传/新建",
+          "titleHint": "排水管阻尼隔声片20261130.pdf",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
+          "folderToken": "DZ1afmlZ8llurNdqv65cggUenRT",
+          "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/YJukb2EJSoz9XYxTE3rcR9XGnqg"
         }
       }
     }
