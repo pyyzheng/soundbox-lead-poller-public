@@ -45,7 +45,9 @@ from option_field_match import (
 TZ_SHANGHAI = ZoneInfo("Asia/Shanghai")
 
 # 区内花名册（并列最少时按此顺序取第一个）
-ME_ROSTER: tuple[str, ...] = ("Gigi", "Cathy")
+ME_ROSTER: tuple[str, ...] = ("Gigi", "Cathy", "Jannice")
+# 2026-12-28：Gigi 暂停接中东及公区新询盘，恢复时间待通知；保留其历史统计。
+ME_ASSIGNMENT_ROSTER: tuple[str, ...] = ("Cathy", "Jannice")
 ASIA_ROSTER: tuple[str, ...] = ("Tiya", "Zoe", "Kevin", "Rita")  # 并列时优先 Tiya
 # 邹盈（Zoe）退出询盘分配，仍保留在计数名单中。
 ASIA_ASSIGNMENT_ROSTER = tuple(name for name in ASIA_ROSTER if name != "Zoe")
@@ -57,13 +59,14 @@ ASSIGNMENT_PAUSE: dict[str, tuple[date, date]] = {
     "Rita": (date(2026, 12, 9), date(2026, 12, 14)),
 }
 
-# 人级累计统计对象（Jannice 代理不进最少池，可不计入竞争；仍可统计但不参与选人）
+# 人级累计统计对象（含代理、查重继承的自动分配）
 TRACKED_ASSIGNEES: frozenset[str] = frozenset(ME_ROSTER + ASIA_ROSTER)
 
 # 新人入职日（上海日历）：当天对齐同伴已有累计，次日只垫昨日存量，之后完全实计
 NEWCOMER_JOIN_DATE: dict[str, date] = {
     "Zoe": date(2026, 9, 15),
     "Tiya": date(2026, 9, 29),
+    "Jannice": date(2026, 12, 28),
 }
 
 POOL_ME = "ME"
@@ -132,7 +135,7 @@ def to_utc_ms(dt: datetime) -> int:
 
 def _roster_for_assignee(name: str) -> tuple[str, ...]:
     if name in ME_ROSTER:
-        return ME_ROSTER
+        return ME_ASSIGNMENT_ROSTER
     if name in ASIA_ROSTER:
         return ASIA_ROSTER
     return ()
@@ -325,7 +328,7 @@ def next_public_region(current: int) -> int:
 def roster_for_public_region(region: int) -> tuple[str, ...]:
     if region == PUBLIC_REGION_ASIA:
         return ASIA_ASSIGNMENT_ROSTER
-    return ME_ROSTER
+    return ME_ASSIGNMENT_ROSTER
 
 
 def pick_daily_least_assignee(
@@ -344,7 +347,7 @@ def pick_daily_least_assignee(
     suffix = queue_key_suffix(queue_key)
 
     if pool == POOL_ME:
-        assignee = pick_least_assignee(active_assignment_roster(ME_ROSTER, today), counts)
+        assignee = pick_least_assignee(active_assignment_roster(ME_ASSIGNMENT_ROSTER, today), counts)
         return DailyLeastPickResult(
             assignee=assignee,
             pool=pool,

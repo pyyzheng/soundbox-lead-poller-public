@@ -2,7 +2,7 @@
 """同步「按天最少优先计数」看板表。
 
 口径与 cloud-assignment-unblock 一致：
-- 人级一本账：Gigi/Cathy/Tiya/Zoe/Kevin/Rita
+- 人级一本账：Gigi/Cathy/Jannice/Tiya/Zoe/Kevin/Rita
 - 昨+今（Asia/Shanghai）；人工改派非空不计
 - 公区下一区指针状态来自指针表 `__DAILY_LEAST__|公区区指针`（全表同值）
 
@@ -32,6 +32,7 @@ from assignment_fields import (  # noqa: E402
 )
 from daily_least_assign import (  # noqa: E402
     ASIA_ROSTER,
+    ME_ASSIGNMENT_ROSTER,
     ME_ROSTER,
     PUBLIC_REGION_ME,
     PUBLIC_REGION_POINTER_KEY,
@@ -242,10 +243,13 @@ def sync(token: str) -> int:
 
     changed = 0
     for detail in details:
-        roster = ME_ROSTER if detail.name in ME_ROSTER else ASIA_ROSTER
+        roster = ME_ASSIGNMENT_ROSTER if detail.name in ME_ROSTER else ASIA_ROSTER
         aligned_total = int(totals.get(detail.name, detail.total))
         debt = debt_within_roster(detail.name, totals, roster)
         note = RULE_NOTE
+        if detail.name in ME_ROSTER and detail.name not in ME_ASSIGNMENT_ROSTER:
+            debt = 0
+            note = f"{RULE_NOTE}；中东区暂停分配新询盘，恢复时间待通知"
         actual_total = int(actual_totals.get(detail.name, detail.total))
         if aligned_total != actual_total:
             note = f"{RULE_NOTE}；实计昨+今={actual_total}，起跑线对齐后选人累计={aligned_total}"

@@ -73,7 +73,7 @@ class DailyLeastPoolTests(unittest.TestCase):
         self.assertFalse(is_daily_least_queue("谷歌|欧洲公区队列"))
 
     def test_pick_least_tie_break_roster_order(self):
-        counts = {"Gigi": 3, "Cathy": 3}
+        counts = {"Gigi": 3, "Cathy": 3, "Jannice": 3}
         self.assertEqual(pick_least_assignee(ME_ROSTER, counts), "Gigi")
         counts = {"Tiya": 5, "Kevin": 5, "Rita": 4, "Zoe": 5}
         self.assertEqual(pick_least_assignee(ASIA_ROSTER, counts), "Rita")
@@ -83,7 +83,7 @@ class DailyLeastPoolTests(unittest.TestCase):
         )
 
     def test_me_picks_lower_count(self):
-        counts = {"Gigi": 10, "Cathy": 7, "Kevin": 0, "Rita": 0, "Zoe": 0}
+        counts = {"Gigi": 0, "Jannice": 10, "Cathy": 7, "Kevin": 0, "Rita": 0, "Zoe": 0}
         pick = pick_daily_least_assignee("谷歌|中东区队列", counts, PUBLIC_REGION_ME)
         self.assertIsNotNone(pick)
         assert pick is not None
@@ -91,10 +91,10 @@ class DailyLeastPoolTests(unittest.TestCase):
         self.assertFalse(pick.advance_public_region)
 
     def test_public_alternates_region(self):
-        counts = {"Gigi": 1, "Cathy": 2, "Tiya": 9, "Kevin": 1, "Rita": 3, "Zoe": 0}
+        counts = {"Gigi": 0, "Jannice": 1, "Cathy": 2, "Tiya": 9, "Kevin": 1, "Rita": 3, "Zoe": 0}
         pick1 = pick_daily_least_assignee("谷歌|南美非洲公区队列", counts, PUBLIC_REGION_ME)
         assert pick1 is not None
-        self.assertEqual(pick1.assignee, "Gigi")
+        self.assertEqual(pick1.assignee, "Jannice")
         self.assertTrue(pick1.advance_public_region)
         self.assertEqual(pick1.next_public_region, PUBLIC_REGION_ASIA)
 
@@ -113,18 +113,20 @@ class DailyLeastPoolTests(unittest.TestCase):
         self.assertEqual(pick.assignee, "Kevin")
 
     def test_agency_gap_then_least_prefers_behind(self):
-        """Cathy 因代理累计升高后，中东普通单应补给 Gigi。"""
-        counts = {"Gigi": 5, "Cathy": 5, "Kevin": 0, "Rita": 0, "Zoe": 0}
+        """Cathy 因代理累计升高后，中东普通单应补给 Jannice。"""
+        counts = {"Gigi": 0, "Jannice": 5, "Cathy": 5, "Kevin": 0, "Rita": 0, "Zoe": 0}
         bump_count(counts, "Cathy")  # 阿联酋代理
         bump_count(counts, "Cathy")
         pick = pick_daily_least_assignee("Facebook|中东区队列", counts, PUBLIC_REGION_ME)
         assert pick is not None
-        self.assertEqual(pick.assignee, "Gigi")
+        self.assertEqual(pick.assignee, "Jannice")
 
     def test_counts_exclude_manual(self):
         self.assertTrue(counts_should_include(final_assignee="Cathy", manual_assignee=""))
         self.assertFalse(counts_should_include(final_assignee="Cathy", manual_assignee="Gigi"))
-        self.assertFalse(counts_should_include(final_assignee="Jannice", manual_assignee=""))
+        self.assertTrue(counts_should_include(final_assignee="Jannice", manual_assignee=""))
+        self.assertFalse(counts_should_include(final_assignee="Jannice", manual_assignee="Cathy"))
+        self.assertFalse(counts_should_include(final_assignee="Snow", manual_assignee=""))
 
     def test_newcomer_align(self):
         counts = {"Gigi": 12, "Cathy": 8}
@@ -330,6 +332,31 @@ class DailyLeastPoolTests(unittest.TestCase):
         self.assertFalse(
             should_resume_agent_hold("Rita", "启用", note, date(2026, 12, 14))
         )
+
+    def test_middle_east_pauses_gigi_and_includes_jannice(self):
+        from datetime import date
+
+        from daily_least_assign import apply_newcomer_start_line, totals_from_split
+
+        today = date(2026, 12, 30)
+        for queue in ("谷歌|中东区队列", "谷歌|中东/非洲区队列", "谷歌|南美非洲公区队列"):
+            for counts, expected in (
+                ({"Gigi": 0, "Cathy": 0, "Jannice": 0}, "Cathy"),
+                ({"Gigi": 0, "Cathy": 1, "Jannice": 0}, "Jannice"),
+                ({"Gigi": 0, "Cathy": 1, "Jannice": 2}, "Cathy"),
+            ):
+                pick = pick_daily_least_assignee(queue, counts, PUBLIC_REGION_ME, today=today)
+                assert pick is not None
+                self.assertEqual(pick.assignee, expected)
+
+        split = {
+            "Gigi": {"yesterday": 9, "today": 0},
+            "Cathy": {"yesterday": 1, "today": 1},
+            "Jannice": {"yesterday": 0, "today": 0},
+        }
+        raised = apply_newcomer_start_line(split, today=date(2026, 12, 28))
+        self.assertEqual(raised, ["Jannice"])
+        self.assertEqual(totals_from_split(split)["Jannice"], 2)
 
     def test_next_public_region(self):
         self.assertEqual(next_public_region(PUBLIC_REGION_ME), PUBLIC_REGION_ASIA)
