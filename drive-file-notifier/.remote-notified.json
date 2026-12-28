@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:40:29.134Z",
+  "updatedAt": "2026-12-28T08:40:35.810Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -2269,6 +2269,76 @@
               "name": "ART POD画册20261221(中文版).pdf"
             }
           ]
+        }
+      }
+    },
+    "rv_my711p0i_5wh0r8": {
+      "id": "rv_my711p0i_5wh0r8",
+      "status": "pending",
+      "createdAt": "2026-12-28T08:40:31.458Z",
+      "updatedAt": "2026-12-28T08:40:35.538Z",
+      "messageId": "om_x100b7c1646d47888b148d7c10c767c2",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7c1646d47888b148d7c10c767c2"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7c1646e6cca0b11689b8f8678c3"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "Put6bnil3ooU7xxmzfgcF2D1n9e"
+      ],
+      "spec": {
+        "kind": "file",
+        "tokens": [
+          "Put6bnil3ooU7xxmzfgcF2D1n9e"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
+          "fileNames": [
+            "阻尼隔声地板20261228.pdf"
+          ],
+          "files": [
+            {
+              "name": "阻尼隔声地板20261228.pdf",
+              "token": "Put6bnil3ooU7xxmzfgcF2D1n9e",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Put6bnil3ooU7xxmzfgcF2D1n9e"
+            }
+          ],
+          "folder": {
+            "name": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
+            "token": "DZ1afmlZ8llurNdqv65cggUenRT",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/DZ1afmlZ8llurNdqv65cggUenRT"
+          },
+          "links": [
+            {
+              "label": "阻尼隔声地板20261228.pdf",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Put6bnil3ooU7xxmzfgcF2D1n9e"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/DZ1afmlZ8llurNdqv65cggUenRT"
+            }
+          ]
+        },
+        "payload": {
+          "fileToken": "Put6bnil3ooU7xxmzfgcF2D1n9e",
+          "fileType": "file",
+          "reason": "文件夹有新上传/新建",
+          "titleHint": "阻尼隔声地板20261228.pdf",
+          "folderPath": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
+          "folderToken": "DZ1afmlZ8llurNdqv65cggUenRT",
+          "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/Put6bnil3ooU7xxmzfgcF2D1n9e"
         }
       }
     }
