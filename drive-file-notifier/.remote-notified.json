@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:11:41.758Z",
+  "updatedAt": "2026-12-31T07:11:59.470Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -619,317 +619,6 @@
       "publishClaimOwner": "45731646055",
       "publishClaimedAt": "2026-11-26T00:51:16.188Z"
     },
-    "rv_mxr4ztz2_1jyn2n": {
-      "id": "rv_mxr4ztz2_1jyn2n",
-      "status": "sent",
-      "createdAt": "2026-12-17T05:46:44.222Z",
-      "updatedAt": "2026-12-17T07:07:55.394Z",
-      "messageId": "om_x100b7d033ba20ca8c1e4c5189c03184",
-      "messages": [
-        {
-          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
-          "name": "郑培友",
-          "messageId": "om_x100b7d033ba20ca8c1e4c5189c03184"
-        },
-        {
-          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
-          "name": "米拉",
-          "messageId": "om_x100b7d033bb044b4c0a17677dec072a"
-        }
-      ],
-      "decidedByName": "米拉",
-      "error": "",
-      "groupSent": true,
-      "tokens": [
-        "YsXIb1EPzoJ608xpknBcCSVYn1e",
-        "HAazbGexAoSnTxxju3ucs8KMnzg",
-        "HNgQby0Gboql42x1LlzcuYrWnzh",
-        "NP5Kbx8KIoWvsYxlDIBc9b2GnQd",
-        "Fh7sba5Rko7YPcxqFWocRYvgnzf",
-        "FTgfbINBFoVa35xit3Mc2vzBnad",
-        "HpqpbagTooGRwIx6wzDcmIixn6d",
-        "PmL0bmUP6oVHsoxgBF2c1BNAnpg",
-        "LKUrbmw9boC0x4xGhgncrRO2n0R",
-        "EUIqbLitIo1P7yxcrQQcXkuanHd",
-        "G2h6bqUeqoF4bnxFyHXcl7mNnch",
-        "QCvGbuD1IoShgrxy7mLc30bEnqG",
-        "TcrubCA3moO0gWxUDGQcJi5PnpE",
-        "IhpibRCiDo4TCqxjH5IcWElanbf"
-      ],
-      "spec": {
-        "kind": "zip",
-        "tokens": [
-          "YsXIb1EPzoJ608xpknBcCSVYn1e",
-          "HAazbGexAoSnTxxju3ucs8KMnzg",
-          "HNgQby0Gboql42x1LlzcuYrWnzh",
-          "NP5Kbx8KIoWvsYxlDIBc9b2GnQd",
-          "Fh7sba5Rko7YPcxqFWocRYvgnzf",
-          "FTgfbINBFoVa35xit3Mc2vzBnad",
-          "HpqpbagTooGRwIx6wzDcmIixn6d",
-          "PmL0bmUP6oVHsoxgBF2c1BNAnpg",
-          "LKUrbmw9boC0x4xGhgncrRO2n0R",
-          "EUIqbLitIo1P7yxcrQQcXkuanHd",
-          "G2h6bqUeqoF4bnxFyHXcl7mNnch",
-          "QCvGbuD1IoShgrxy7mLc30bEnqG",
-          "TcrubCA3moO0gWxUDGQcJi5PnpE",
-          "IhpibRCiDo4TCqxjH5IcWElanbf"
-        ],
-        "summary": {
-          "eventLabel": "文件夹有新上传/新建",
-          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京航空航天大学-SR静音舱、家居舱(袁娅虹)",
-          "fileNames": [
-            "图层 9.jpg",
-            "图层 8.jpg",
-            "图层 7.jpg",
-            "图层 6.jpg",
-            "图层 5.jpg",
-            "图层 4.jpg",
-            "图层 3.jpg",
-            "图层 2.jpg",
-            "图层 15.jpg",
-            "图层 14.jpg",
-            "图层 13.jpg",
-            "图层 11.jpg",
-            "图层 10.jpg",
-            "图层 1.jpg"
-          ],
-          "files": [
-            {
-              "name": "图层 9.jpg",
-              "token": "YsXIb1EPzoJ608xpknBcCSVYn1e",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YsXIb1EPzoJ608xpknBcCSVYn1e"
-            },
-            {
-              "name": "图层 8.jpg",
-              "token": "HAazbGexAoSnTxxju3ucs8KMnzg",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HAazbGexAoSnTxxju3ucs8KMnzg"
-            },
-            {
-              "name": "图层 7.jpg",
-              "token": "HNgQby0Gboql42x1LlzcuYrWnzh",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HNgQby0Gboql42x1LlzcuYrWnzh"
-            },
-            {
-              "name": "图层 6.jpg",
-              "token": "NP5Kbx8KIoWvsYxlDIBc9b2GnQd",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NP5Kbx8KIoWvsYxlDIBc9b2GnQd"
-            },
-            {
-              "name": "图层 5.jpg",
-              "token": "Fh7sba5Rko7YPcxqFWocRYvgnzf",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Fh7sba5Rko7YPcxqFWocRYvgnzf"
-            },
-            {
-              "name": "图层 4.jpg",
-              "token": "FTgfbINBFoVa35xit3Mc2vzBnad",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FTgfbINBFoVa35xit3Mc2vzBnad"
-            },
-            {
-              "name": "图层 3.jpg",
-              "token": "HpqpbagTooGRwIx6wzDcmIixn6d",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HpqpbagTooGRwIx6wzDcmIixn6d"
-            },
-            {
-              "name": "图层 2.jpg",
-              "token": "PmL0bmUP6oVHsoxgBF2c1BNAnpg",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PmL0bmUP6oVHsoxgBF2c1BNAnpg"
-            },
-            {
-              "name": "图层 15.jpg",
-              "token": "LKUrbmw9boC0x4xGhgncrRO2n0R",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/LKUrbmw9boC0x4xGhgncrRO2n0R"
-            },
-            {
-              "name": "图层 14.jpg",
-              "token": "EUIqbLitIo1P7yxcrQQcXkuanHd",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/EUIqbLitIo1P7yxcrQQcXkuanHd"
-            },
-            {
-              "name": "图层 13.jpg",
-              "token": "G2h6bqUeqoF4bnxFyHXcl7mNnch",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G2h6bqUeqoF4bnxFyHXcl7mNnch"
-            },
-            {
-              "name": "图层 11.jpg",
-              "token": "QCvGbuD1IoShgrxy7mLc30bEnqG",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/QCvGbuD1IoShgrxy7mLc30bEnqG"
-            },
-            {
-              "name": "图层 10.jpg",
-              "token": "TcrubCA3moO0gWxUDGQcJi5PnpE",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TcrubCA3moO0gWxUDGQcJi5PnpE"
-            },
-            {
-              "name": "图层 1.jpg",
-              "token": "IhpibRCiDo4TCqxjH5IcWElanbf",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/IhpibRCiDo4TCqxjH5IcWElanbf"
-            }
-          ],
-          "folder": {
-            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京航空航天大学-SR静音舱、家居舱(袁娅虹)",
-            "token": "OHTefk5sTlD7Xwd9kjhcFzNbnmd",
-            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/OHTefk5sTlD7Xwd9kjhcFzNbnmd"
-          },
-          "links": [
-            {
-              "label": "图层 9.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YsXIb1EPzoJ608xpknBcCSVYn1e"
-            },
-            {
-              "label": "图层 8.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HAazbGexAoSnTxxju3ucs8KMnzg"
-            },
-            {
-              "label": "图层 7.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HNgQby0Gboql42x1LlzcuYrWnzh"
-            },
-            {
-              "label": "图层 6.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NP5Kbx8KIoWvsYxlDIBc9b2GnQd"
-            },
-            {
-              "label": "图层 5.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Fh7sba5Rko7YPcxqFWocRYvgnzf"
-            },
-            {
-              "label": "图层 4.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FTgfbINBFoVa35xit3Mc2vzBnad"
-            },
-            {
-              "label": "图层 3.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HpqpbagTooGRwIx6wzDcmIixn6d"
-            },
-            {
-              "label": "图层 2.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PmL0bmUP6oVHsoxgBF2c1BNAnpg"
-            },
-            {
-              "label": "图层 15.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/LKUrbmw9boC0x4xGhgncrRO2n0R"
-            },
-            {
-              "label": "图层 14.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/EUIqbLitIo1P7yxcrQQcXkuanHd"
-            },
-            {
-              "label": "图层 13.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G2h6bqUeqoF4bnxFyHXcl7mNnch"
-            },
-            {
-              "label": "图层 11.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/QCvGbuD1IoShgrxy7mLc30bEnqG"
-            },
-            {
-              "label": "图层 10.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TcrubCA3moO0gWxUDGQcJi5PnpE"
-            },
-            {
-              "label": "图层 1.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/IhpibRCiDo4TCqxjH5IcWElanbf"
-            },
-            {
-              "label": "文件夹",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/OHTefk5sTlD7Xwd9kjhcFzNbnmd"
-            }
-          ]
-        },
-        "payload": {
-          "reason": "文件夹有新上传/新建",
-          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京航空航天大学-SR静音舱、家居舱(袁娅虹)",
-          "folderToken": "OHTefk5sTlD7Xwd9kjhcFzNbnmd",
-          "zipNameHint": "B-北京航空航天大学-SR静音舱、家居舱(袁娅虹)",
-          "files": [
-            {
-              "token": "YsXIb1EPzoJ608xpknBcCSVYn1e",
-              "type": "file",
-              "name": "图层 9.jpg"
-            },
-            {
-              "token": "HAazbGexAoSnTxxju3ucs8KMnzg",
-              "type": "file",
-              "name": "图层 8.jpg"
-            },
-            {
-              "token": "HNgQby0Gboql42x1LlzcuYrWnzh",
-              "type": "file",
-              "name": "图层 7.jpg"
-            },
-            {
-              "token": "NP5Kbx8KIoWvsYxlDIBc9b2GnQd",
-              "type": "file",
-              "name": "图层 6.jpg"
-            },
-            {
-              "token": "Fh7sba5Rko7YPcxqFWocRYvgnzf",
-              "type": "file",
-              "name": "图层 5.jpg"
-            },
-            {
-              "token": "FTgfbINBFoVa35xit3Mc2vzBnad",
-              "type": "file",
-              "name": "图层 4.jpg"
-            },
-            {
-              "token": "HpqpbagTooGRwIx6wzDcmIixn6d",
-              "type": "file",
-              "name": "图层 3.jpg"
-            },
-            {
-              "token": "PmL0bmUP6oVHsoxgBF2c1BNAnpg",
-              "type": "file",
-              "name": "图层 2.jpg"
-            },
-            {
-              "token": "LKUrbmw9boC0x4xGhgncrRO2n0R",
-              "type": "file",
-              "name": "图层 15.jpg"
-            },
-            {
-              "token": "EUIqbLitIo1P7yxcrQQcXkuanHd",
-              "type": "file",
-              "name": "图层 14.jpg"
-            },
-            {
-              "token": "G2h6bqUeqoF4bnxFyHXcl7mNnch",
-              "type": "file",
-              "name": "图层 13.jpg"
-            },
-            {
-              "token": "QCvGbuD1IoShgrxy7mLc30bEnqG",
-              "type": "file",
-              "name": "图层 11.jpg"
-            },
-            {
-              "token": "TcrubCA3moO0gWxUDGQcJi5PnpE",
-              "type": "file",
-              "name": "图层 10.jpg"
-            },
-            {
-              "token": "IhpibRCiDo4TCqxjH5IcWElanbf",
-              "type": "file",
-              "name": "图层 1.jpg"
-            }
-          ]
-        }
-      },
-      "publishRequestedAt": "2026-12-17T07:06:31.854Z",
-      "publishClaimOwner": "49997732090",
-      "publishClaimedAt": "2026-12-17T07:07:02.519Z"
-    },
     "rv_mxr6ix6c_0vps9b": {
       "id": "rv_mxr6ix6c_0vps9b",
       "status": "pending",
@@ -1021,448 +710,6 @@
           ]
         }
       }
-    },
-    "rv_mxr6jlyc_ftmtid": {
-      "id": "rv_mxr6jlyc_ftmtid",
-      "status": "sent",
-      "createdAt": "2026-12-17T06:30:06.564Z",
-      "updatedAt": "2026-12-17T07:08:15.905Z",
-      "messageId": "om_x100b7d0c5934dcb0b19c4f2d00bddf4",
-      "messages": [
-        {
-          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
-          "name": "郑培友",
-          "messageId": "om_x100b7d0c5934dcb0b19c4f2d00bddf4"
-        },
-        {
-          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
-          "name": "米拉",
-          "messageId": "om_x100b7d0c56c664b8cfe72e88e5e96e2"
-        }
-      ],
-      "decidedByName": "米拉",
-      "error": "",
-      "groupSent": true,
-      "tokens": [
-        "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
-        "PHI9bdIGXomIsuxYN1kcMFKZnLb",
-        "FhtqbQr2zo7WbTxgxIock50FnNh",
-        "UuNgbfIhCoSBAaxyQl1colZxn6g",
-        "UrN3bto2eo6S5vx3sXKcpRZRnJf",
-        "NLjQbRETqo6wMlx0vIac38jknzd",
-        "G7ZgbAUiPoQZAqxadDIchfecnWg",
-        "VXL8bUpvGoDTbFxjSTlczTzInch",
-        "Iy4kbtigRoWn05xUJO6cFYZ4nlA"
-      ],
-      "spec": {
-        "kind": "zip",
-        "tokens": [
-          "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
-          "PHI9bdIGXomIsuxYN1kcMFKZnLb",
-          "FhtqbQr2zo7WbTxgxIock50FnNh",
-          "UuNgbfIhCoSBAaxyQl1colZxn6g",
-          "UrN3bto2eo6S5vx3sXKcpRZRnJf",
-          "NLjQbRETqo6wMlx0vIac38jknzd",
-          "G7ZgbAUiPoQZAqxadDIchfecnWg",
-          "VXL8bUpvGoDTbFxjSTlczTzInch",
-          "Iy4kbtigRoWn05xUJO6cFYZ4nlA"
-        ],
-        "summary": {
-          "eventLabel": "文件夹有新上传/新建",
-          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
-          "fileNames": [
-            "图层 9.jpg",
-            "图层 8.jpg",
-            "图层 7.jpg",
-            "图层 6.jpg",
-            "图层 5.jpg",
-            "图层 4.jpg",
-            "图层 3.jpg",
-            "图层 2.jpg",
-            "图层 1.jpg"
-          ],
-          "files": [
-            {
-              "name": "图层 9.jpg",
-              "token": "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NuBIbnTyQoZwGtxhvXfcnA1DnNe"
-            },
-            {
-              "name": "图层 8.jpg",
-              "token": "PHI9bdIGXomIsuxYN1kcMFKZnLb",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PHI9bdIGXomIsuxYN1kcMFKZnLb"
-            },
-            {
-              "name": "图层 7.jpg",
-              "token": "FhtqbQr2zo7WbTxgxIock50FnNh",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FhtqbQr2zo7WbTxgxIock50FnNh"
-            },
-            {
-              "name": "图层 6.jpg",
-              "token": "UuNgbfIhCoSBAaxyQl1colZxn6g",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UuNgbfIhCoSBAaxyQl1colZxn6g"
-            },
-            {
-              "name": "图层 5.jpg",
-              "token": "UrN3bto2eo6S5vx3sXKcpRZRnJf",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UrN3bto2eo6S5vx3sXKcpRZRnJf"
-            },
-            {
-              "name": "图层 4.jpg",
-              "token": "NLjQbRETqo6wMlx0vIac38jknzd",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NLjQbRETqo6wMlx0vIac38jknzd"
-            },
-            {
-              "name": "图层 3.jpg",
-              "token": "G7ZgbAUiPoQZAqxadDIchfecnWg",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G7ZgbAUiPoQZAqxadDIchfecnWg"
-            },
-            {
-              "name": "图层 2.jpg",
-              "token": "VXL8bUpvGoDTbFxjSTlczTzInch",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/VXL8bUpvGoDTbFxjSTlczTzInch"
-            },
-            {
-              "name": "图层 1.jpg",
-              "token": "Iy4kbtigRoWn05xUJO6cFYZ4nlA",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Iy4kbtigRoWn05xUJO6cFYZ4nlA"
-            }
-          ],
-          "folder": {
-            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
-            "token": "MeCOf38L2lfVwNd02J8cdt7LnId",
-            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/MeCOf38L2lfVwNd02J8cdt7LnId"
-          },
-          "links": [
-            {
-              "label": "图层 9.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NuBIbnTyQoZwGtxhvXfcnA1DnNe"
-            },
-            {
-              "label": "图层 8.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PHI9bdIGXomIsuxYN1kcMFKZnLb"
-            },
-            {
-              "label": "图层 7.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FhtqbQr2zo7WbTxgxIock50FnNh"
-            },
-            {
-              "label": "图层 6.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UuNgbfIhCoSBAaxyQl1colZxn6g"
-            },
-            {
-              "label": "图层 5.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/UrN3bto2eo6S5vx3sXKcpRZRnJf"
-            },
-            {
-              "label": "图层 4.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NLjQbRETqo6wMlx0vIac38jknzd"
-            },
-            {
-              "label": "图层 3.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G7ZgbAUiPoQZAqxadDIchfecnWg"
-            },
-            {
-              "label": "图层 2.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/VXL8bUpvGoDTbFxjSTlczTzInch"
-            },
-            {
-              "label": "图层 1.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Iy4kbtigRoWn05xUJO6cFYZ4nlA"
-            },
-            {
-              "label": "文件夹",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/MeCOf38L2lfVwNd02J8cdt7LnId"
-            }
-          ]
-        },
-        "payload": {
-          "reason": "文件夹有新上传/新建",
-          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
-          "folderToken": "MeCOf38L2lfVwNd02J8cdt7LnId",
-          "zipNameHint": "B-北京中医药大学-图书馆-SR静音舱(袁娅虹)",
-          "files": [
-            {
-              "token": "NuBIbnTyQoZwGtxhvXfcnA1DnNe",
-              "type": "file",
-              "name": "图层 9.jpg"
-            },
-            {
-              "token": "PHI9bdIGXomIsuxYN1kcMFKZnLb",
-              "type": "file",
-              "name": "图层 8.jpg"
-            },
-            {
-              "token": "FhtqbQr2zo7WbTxgxIock50FnNh",
-              "type": "file",
-              "name": "图层 7.jpg"
-            },
-            {
-              "token": "UuNgbfIhCoSBAaxyQl1colZxn6g",
-              "type": "file",
-              "name": "图层 6.jpg"
-            },
-            {
-              "token": "UrN3bto2eo6S5vx3sXKcpRZRnJf",
-              "type": "file",
-              "name": "图层 5.jpg"
-            },
-            {
-              "token": "NLjQbRETqo6wMlx0vIac38jknzd",
-              "type": "file",
-              "name": "图层 4.jpg"
-            },
-            {
-              "token": "G7ZgbAUiPoQZAqxadDIchfecnWg",
-              "type": "file",
-              "name": "图层 3.jpg"
-            },
-            {
-              "token": "VXL8bUpvGoDTbFxjSTlczTzInch",
-              "type": "file",
-              "name": "图层 2.jpg"
-            },
-            {
-              "token": "Iy4kbtigRoWn05xUJO6cFYZ4nlA",
-              "type": "file",
-              "name": "图层 1.jpg"
-            }
-          ]
-        }
-      },
-      "publishRequestedAt": "2026-12-17T07:06:56.717Z",
-      "publishClaimOwner": "49997795328",
-      "publishClaimedAt": "2026-12-17T07:07:27.864Z"
-    },
-    "rv_mxr6kkve_xk8un9": {
-      "id": "rv_mxr6kkve_xk8un9",
-      "status": "sent",
-      "createdAt": "2026-12-17T06:30:51.818Z",
-      "updatedAt": "2026-12-17T07:08:14.760Z",
-      "messageId": "om_x100b7d0c540280a0b198ed0c6ad37d6",
-      "messages": [
-        {
-          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
-          "name": "郑培友",
-          "messageId": "om_x100b7d0c540280a0b198ed0c6ad37d6"
-        },
-        {
-          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
-          "name": "米拉",
-          "messageId": "om_x100b7d0c542f84a4b05422c97032457"
-        }
-      ],
-      "decidedByName": "米拉",
-      "error": "",
-      "groupSent": true,
-      "tokens": [
-        "CXH2bPGXAoTGbsx564ZcGoNknee",
-        "NQYkbO05OoC0waxJiuic58OVnib",
-        "XvscbnYE5obT5CxZVEkcZZCEnoc",
-        "PMiNb15jVoHbenxNB7AcLdIIn5c",
-        "Fd9kbT82coiup4xElxuccUVjn5c",
-        "BkbybZxWDo5Fq7x8REDcP5wTnrf",
-        "Qc3ibixTVoTLg4xMMQRc1yf9nzg",
-        "JiXdbIc27oSEqpxjdpBcTpbvnGc",
-        "DfTBbejIyo7NihxrtfBcfq5un6g"
-      ],
-      "spec": {
-        "kind": "zip",
-        "tokens": [
-          "CXH2bPGXAoTGbsx564ZcGoNknee",
-          "NQYkbO05OoC0waxJiuic58OVnib",
-          "XvscbnYE5obT5CxZVEkcZZCEnoc",
-          "PMiNb15jVoHbenxNB7AcLdIIn5c",
-          "Fd9kbT82coiup4xElxuccUVjn5c",
-          "BkbybZxWDo5Fq7x8REDcP5wTnrf",
-          "Qc3ibixTVoTLg4xMMQRc1yf9nzg",
-          "JiXdbIc27oSEqpxjdpBcTpbvnGc",
-          "DfTBbejIyo7NihxrtfBcfq5un6g"
-        ],
-        "summary": {
-          "eventLabel": "文件夹有新上传/新建",
-          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京工商大学图书馆-SR静音舱(袁娅虹)",
-          "fileNames": [
-            "图层 9.jpg",
-            "图层 8.jpg",
-            "图层 7.jpg",
-            "图层 6.jpg",
-            "图层 5.jpg",
-            "图层 4.jpg",
-            "图层 3.jpg",
-            "图层 2.jpg",
-            "图层 1.jpg"
-          ],
-          "files": [
-            {
-              "name": "图层 9.jpg",
-              "token": "CXH2bPGXAoTGbsx564ZcGoNknee",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/CXH2bPGXAoTGbsx564ZcGoNknee"
-            },
-            {
-              "name": "图层 8.jpg",
-              "token": "NQYkbO05OoC0waxJiuic58OVnib",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NQYkbO05OoC0waxJiuic58OVnib"
-            },
-            {
-              "name": "图层 7.jpg",
-              "token": "XvscbnYE5obT5CxZVEkcZZCEnoc",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XvscbnYE5obT5CxZVEkcZZCEnoc"
-            },
-            {
-              "name": "图层 6.jpg",
-              "token": "PMiNb15jVoHbenxNB7AcLdIIn5c",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PMiNb15jVoHbenxNB7AcLdIIn5c"
-            },
-            {
-              "name": "图层 5.jpg",
-              "token": "Fd9kbT82coiup4xElxuccUVjn5c",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Fd9kbT82coiup4xElxuccUVjn5c"
-            },
-            {
-              "name": "图层 4.jpg",
-              "token": "BkbybZxWDo5Fq7x8REDcP5wTnrf",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/BkbybZxWDo5Fq7x8REDcP5wTnrf"
-            },
-            {
-              "name": "图层 3.jpg",
-              "token": "Qc3ibixTVoTLg4xMMQRc1yf9nzg",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Qc3ibixTVoTLg4xMMQRc1yf9nzg"
-            },
-            {
-              "name": "图层 2.jpg",
-              "token": "JiXdbIc27oSEqpxjdpBcTpbvnGc",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/JiXdbIc27oSEqpxjdpBcTpbvnGc"
-            },
-            {
-              "name": "图层 1.jpg",
-              "token": "DfTBbejIyo7NihxrtfBcfq5un6g",
-              "type": "file",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/DfTBbejIyo7NihxrtfBcfq5un6g"
-            }
-          ],
-          "folder": {
-            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京工商大学图书馆-SR静音舱(袁娅虹)",
-            "token": "Da4OfV1CrlqXJhdV7HtcXYHfnZg",
-            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/Da4OfV1CrlqXJhdV7HtcXYHfnZg"
-          },
-          "links": [
-            {
-              "label": "图层 9.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/CXH2bPGXAoTGbsx564ZcGoNknee"
-            },
-            {
-              "label": "图层 8.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NQYkbO05OoC0waxJiuic58OVnib"
-            },
-            {
-              "label": "图层 7.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XvscbnYE5obT5CxZVEkcZZCEnoc"
-            },
-            {
-              "label": "图层 6.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PMiNb15jVoHbenxNB7AcLdIIn5c"
-            },
-            {
-              "label": "图层 5.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Fd9kbT82coiup4xElxuccUVjn5c"
-            },
-            {
-              "label": "图层 4.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/BkbybZxWDo5Fq7x8REDcP5wTnrf"
-            },
-            {
-              "label": "图层 3.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Qc3ibixTVoTLg4xMMQRc1yf9nzg"
-            },
-            {
-              "label": "图层 2.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/JiXdbIc27oSEqpxjdpBcTpbvnGc"
-            },
-            {
-              "label": "图层 1.jpg",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/file/DfTBbejIyo7NihxrtfBcfq5un6g"
-            },
-            {
-              "label": "文件夹",
-              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/Da4OfV1CrlqXJhdV7HtcXYHfnZg"
-            }
-          ]
-        },
-        "payload": {
-          "reason": "文件夹有新上传/新建",
-          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京工商大学图书馆-SR静音舱(袁娅虹)",
-          "folderToken": "Da4OfV1CrlqXJhdV7HtcXYHfnZg",
-          "zipNameHint": "B-北京工商大学图书馆-SR静音舱(袁娅虹)",
-          "files": [
-            {
-              "token": "CXH2bPGXAoTGbsx564ZcGoNknee",
-              "type": "file",
-              "name": "图层 9.jpg"
-            },
-            {
-              "token": "NQYkbO05OoC0waxJiuic58OVnib",
-              "type": "file",
-              "name": "图层 8.jpg"
-            },
-            {
-              "token": "XvscbnYE5obT5CxZVEkcZZCEnoc",
-              "type": "file",
-              "name": "图层 7.jpg"
-            },
-            {
-              "token": "PMiNb15jVoHbenxNB7AcLdIIn5c",
-              "type": "file",
-              "name": "图层 6.jpg"
-            },
-            {
-              "token": "Fd9kbT82coiup4xElxuccUVjn5c",
-              "type": "file",
-              "name": "图层 5.jpg"
-            },
-            {
-              "token": "BkbybZxWDo5Fq7x8REDcP5wTnrf",
-              "type": "file",
-              "name": "图层 4.jpg"
-            },
-            {
-              "token": "Qc3ibixTVoTLg4xMMQRc1yf9nzg",
-              "type": "file",
-              "name": "图层 3.jpg"
-            },
-            {
-              "token": "JiXdbIc27oSEqpxjdpBcTpbvnGc",
-              "type": "file",
-              "name": "图层 2.jpg"
-            },
-            {
-              "token": "DfTBbejIyo7NihxrtfBcfq5un6g",
-              "type": "file",
-              "name": "图层 1.jpg"
-            }
-          ]
-        }
-      },
-      "publishRequestedAt": "2026-12-17T07:07:04.177Z",
-      "publishClaimOwner": "49997810849",
-      "publishClaimedAt": "2026-12-17T07:07:33.563Z"
     },
     "rv_mxts9eai_c4x9kc": {
       "id": "rv_mxts9eai_c4x9kc",
@@ -2017,6 +1264,224 @@
           "folderPath": "C-产品画册&产品色卡_20260706-0355PM/Fold-out brochure  OFF隔声降噪 - 单款产品系列折页",
           "folderToken": "DZ1afmlZ8llurNdqv65cggUenRT",
           "driveUrl": "https://rcn1z5q6iyyc.feishu.cn/file/YJukb2EJSoz9XYxTE3rcR9XGnqg"
+        }
+      }
+    },
+    "rv_myb8726n_ggk2vt": {
+      "id": "rv_myb8726n_ggk2vt",
+      "status": "pending",
+      "createdAt": "2026-12-31T07:11:43.823Z",
+      "updatedAt": "2026-12-31T07:11:59.109Z",
+      "messageId": "om_x100b7c544d1a5cbcb29b363d5bff692",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7c544d1a5cbcb29b363d5bff692"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7c544d2a088cb3eb36963b40ffa"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "YS0WbhFTpow1BEx5pRWc9tqBnFg",
+        "Vc0sbvkjGoM2voxoC2uc9WjYnsd",
+        "NHuMbV03vohjHyxrQQbcTi2tnbd",
+        "TDPwbaPhqoQweTxy82Tcht5unCg",
+        "TgxWbgEskoVTAyxhRgQckdzYnb5",
+        "HpZRbIamjoq5A4xUHCvcldDyn0f",
+        "D6KrbaC4koPro9xXRyTcWhFGn3c",
+        "G2ZYbisq4oR3gkx2IVkcxQVMnPe",
+        "CQJfb3zyzoa6JaxIwZvcQF9gnge"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "YS0WbhFTpow1BEx5pRWc9tqBnFg",
+          "Vc0sbvkjGoM2voxoC2uc9WjYnsd",
+          "NHuMbV03vohjHyxrQQbcTi2tnbd",
+          "TDPwbaPhqoQweTxy82Tcht5unCg",
+          "TgxWbgEskoVTAyxhRgQckdzYnb5",
+          "HpZRbIamjoq5A4xUHCvcldDyn0f",
+          "D6KrbaC4koPro9xXRyTcWhFGn3c",
+          "G2ZYbisq4oR3gkx2IVkcxQVMnPe",
+          "CQJfb3zyzoa6JaxIwZvcQF9gnge"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/J-中国矿业大学-VRT静音舱(喻向前)",
+          "fileNames": [
+            "图层 9.jpg",
+            "图层 8.jpg",
+            "图层 7.jpg",
+            "图层 6.jpg",
+            "图层 5.jpg",
+            "图层 4.jpg",
+            "图层 3.jpg",
+            "图层 2.jpg",
+            "图层 1.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 9.jpg",
+              "token": "YS0WbhFTpow1BEx5pRWc9tqBnFg",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YS0WbhFTpow1BEx5pRWc9tqBnFg"
+            },
+            {
+              "name": "图层 8.jpg",
+              "token": "Vc0sbvkjGoM2voxoC2uc9WjYnsd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Vc0sbvkjGoM2voxoC2uc9WjYnsd"
+            },
+            {
+              "name": "图层 7.jpg",
+              "token": "NHuMbV03vohjHyxrQQbcTi2tnbd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NHuMbV03vohjHyxrQQbcTi2tnbd"
+            },
+            {
+              "name": "图层 6.jpg",
+              "token": "TDPwbaPhqoQweTxy82Tcht5unCg",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TDPwbaPhqoQweTxy82Tcht5unCg"
+            },
+            {
+              "name": "图层 5.jpg",
+              "token": "TgxWbgEskoVTAyxhRgQckdzYnb5",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TgxWbgEskoVTAyxhRgQckdzYnb5"
+            },
+            {
+              "name": "图层 4.jpg",
+              "token": "HpZRbIamjoq5A4xUHCvcldDyn0f",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HpZRbIamjoq5A4xUHCvcldDyn0f"
+            },
+            {
+              "name": "图层 3.jpg",
+              "token": "D6KrbaC4koPro9xXRyTcWhFGn3c",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/D6KrbaC4koPro9xXRyTcWhFGn3c"
+            },
+            {
+              "name": "图层 2.jpg",
+              "token": "G2ZYbisq4oR3gkx2IVkcxQVMnPe",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G2ZYbisq4oR3gkx2IVkcxQVMnPe"
+            },
+            {
+              "name": "图层 1.jpg",
+              "token": "CQJfb3zyzoa6JaxIwZvcQF9gnge",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/CQJfb3zyzoa6JaxIwZvcQF9gnge"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/J-中国矿业大学-VRT静音舱(喻向前)",
+            "token": "XdNEf1WxPlklK1dVR6kcNdXsnjh",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/XdNEf1WxPlklK1dVR6kcNdXsnjh"
+          },
+          "links": [
+            {
+              "label": "图层 9.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YS0WbhFTpow1BEx5pRWc9tqBnFg"
+            },
+            {
+              "label": "图层 8.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/Vc0sbvkjGoM2voxoC2uc9WjYnsd"
+            },
+            {
+              "label": "图层 7.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NHuMbV03vohjHyxrQQbcTi2tnbd"
+            },
+            {
+              "label": "图层 6.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TDPwbaPhqoQweTxy82Tcht5unCg"
+            },
+            {
+              "label": "图层 5.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TgxWbgEskoVTAyxhRgQckdzYnb5"
+            },
+            {
+              "label": "图层 4.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/HpZRbIamjoq5A4xUHCvcldDyn0f"
+            },
+            {
+              "label": "图层 3.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/D6KrbaC4koPro9xXRyTcWhFGn3c"
+            },
+            {
+              "label": "图层 2.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/G2ZYbisq4oR3gkx2IVkcxQVMnPe"
+            },
+            {
+              "label": "图层 1.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/CQJfb3zyzoa6JaxIwZvcQF9gnge"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/XdNEf1WxPlklK1dVR6kcNdXsnjh"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/J-中国矿业大学-VRT静音舱(喻向前)",
+          "folderToken": "XdNEf1WxPlklK1dVR6kcNdXsnjh",
+          "zipNameHint": "J-中国矿业大学-VRT静音舱(喻向前)",
+          "files": [
+            {
+              "token": "YS0WbhFTpow1BEx5pRWc9tqBnFg",
+              "type": "file",
+              "name": "图层 9.jpg"
+            },
+            {
+              "token": "Vc0sbvkjGoM2voxoC2uc9WjYnsd",
+              "type": "file",
+              "name": "图层 8.jpg"
+            },
+            {
+              "token": "NHuMbV03vohjHyxrQQbcTi2tnbd",
+              "type": "file",
+              "name": "图层 7.jpg"
+            },
+            {
+              "token": "TDPwbaPhqoQweTxy82Tcht5unCg",
+              "type": "file",
+              "name": "图层 6.jpg"
+            },
+            {
+              "token": "TgxWbgEskoVTAyxhRgQckdzYnb5",
+              "type": "file",
+              "name": "图层 5.jpg"
+            },
+            {
+              "token": "HpZRbIamjoq5A4xUHCvcldDyn0f",
+              "type": "file",
+              "name": "图层 4.jpg"
+            },
+            {
+              "token": "D6KrbaC4koPro9xXRyTcWhFGn3c",
+              "type": "file",
+              "name": "图层 3.jpg"
+            },
+            {
+              "token": "G2ZYbisq4oR3gkx2IVkcxQVMnPe",
+              "type": "file",
+              "name": "图层 2.jpg"
+            },
+            {
+              "token": "CQJfb3zyzoa6JaxIwZvcQF9gnge",
+              "type": "file",
+              "name": "图层 1.jpg"
+            }
+          ]
         }
       }
     }
