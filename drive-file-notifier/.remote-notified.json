@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:20:41.919Z",
+  "updatedAt": "2026-12-31T09:20:57.893Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -1677,6 +1677,242 @@
             },
             {
               "token": "REoubh4mhoYdlBxVf31cBlDNn3c",
+              "type": "file",
+              "name": "图层 1.jpg"
+            }
+          ]
+        }
+      }
+    },
+    "rv_mybcsyf7_76x6ig": {
+      "id": "rv_mybcsyf7_76x6ig",
+      "status": "pending",
+      "createdAt": "2026-12-31T09:20:43.843Z",
+      "updatedAt": "2026-12-31T09:20:57.618Z",
+      "messageId": "om_x100b7c55a94e2c94b0ba93a83880e23",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7c55a94e2c94b0ba93a83880e23"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7c55a95cf4b8b2d9dea575d18c9"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "OTb9bxNfbo4huYxjiWqcDh37ntd",
+        "FhN3bL4ZOoqIqtxC2JScfDDbnjh",
+        "ZL2sblKlooUwX1xe9N3cxKI8nRf",
+        "N48pbhQNKoZKgBxKaGpcmqJSnzc",
+        "TapxbeU1TogMmaxw95CcpCJjnTf",
+        "RgP5bNNRXoVK0VxWM9YcQ2NQn5g",
+        "St0AbDZk4o8B6wxsz30cWyv8nsd",
+        "NHzubj9ysoJnxExJApOc5AuYn4f",
+        "K8bgb3hq6oRcJjxX1FqcQjCgnQf",
+        "PnlNbJhbDoyiO6x7NXOccTGenKf"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "OTb9bxNfbo4huYxjiWqcDh37ntd",
+          "FhN3bL4ZOoqIqtxC2JScfDDbnjh",
+          "ZL2sblKlooUwX1xe9N3cxKI8nRf",
+          "N48pbhQNKoZKgBxKaGpcmqJSnzc",
+          "TapxbeU1TogMmaxw95CcpCJjnTf",
+          "RgP5bNNRXoVK0VxWM9YcQ2NQn5g",
+          "St0AbDZk4o8B6wxsz30cWyv8nsd",
+          "NHzubj9ysoJnxExJApOc5AuYn4f",
+          "K8bgb3hq6oRcJjxX1FqcQjCgnQf",
+          "PnlNbJhbDoyiO6x7NXOccTGenKf"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/S-西电济南变压器股份有限公司-会议室-全息声学模组，软包(麦韬)",
+          "fileNames": [
+            "图层 9.jpg",
+            "图层 8.jpg",
+            "图层 7.jpg",
+            "图层 6.jpg",
+            "图层 5.jpg",
+            "图层 4.jpg",
+            "图层 3.jpg",
+            "图层 2.jpg",
+            "图层 10.jpg",
+            "图层 1.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 9.jpg",
+              "token": "OTb9bxNfbo4huYxjiWqcDh37ntd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/OTb9bxNfbo4huYxjiWqcDh37ntd"
+            },
+            {
+              "name": "图层 8.jpg",
+              "token": "FhN3bL4ZOoqIqtxC2JScfDDbnjh",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FhN3bL4ZOoqIqtxC2JScfDDbnjh"
+            },
+            {
+              "name": "图层 7.jpg",
+              "token": "ZL2sblKlooUwX1xe9N3cxKI8nRf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/ZL2sblKlooUwX1xe9N3cxKI8nRf"
+            },
+            {
+              "name": "图层 6.jpg",
+              "token": "N48pbhQNKoZKgBxKaGpcmqJSnzc",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/N48pbhQNKoZKgBxKaGpcmqJSnzc"
+            },
+            {
+              "name": "图层 5.jpg",
+              "token": "TapxbeU1TogMmaxw95CcpCJjnTf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TapxbeU1TogMmaxw95CcpCJjnTf"
+            },
+            {
+              "name": "图层 4.jpg",
+              "token": "RgP5bNNRXoVK0VxWM9YcQ2NQn5g",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/RgP5bNNRXoVK0VxWM9YcQ2NQn5g"
+            },
+            {
+              "name": "图层 3.jpg",
+              "token": "St0AbDZk4o8B6wxsz30cWyv8nsd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/St0AbDZk4o8B6wxsz30cWyv8nsd"
+            },
+            {
+              "name": "图层 2.jpg",
+              "token": "NHzubj9ysoJnxExJApOc5AuYn4f",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NHzubj9ysoJnxExJApOc5AuYn4f"
+            },
+            {
+              "name": "图层 10.jpg",
+              "token": "K8bgb3hq6oRcJjxX1FqcQjCgnQf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/K8bgb3hq6oRcJjxX1FqcQjCgnQf"
+            },
+            {
+              "name": "图层 1.jpg",
+              "token": "PnlNbJhbDoyiO6x7NXOccTGenKf",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PnlNbJhbDoyiO6x7NXOccTGenKf"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/S-西电济南变压器股份有限公司-会议室-全息声学模组，软包(麦韬)",
+            "token": "Iilmfcax0lBlTydNEbxcYjA5nMQ",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/Iilmfcax0lBlTydNEbxcYjA5nMQ"
+          },
+          "links": [
+            {
+              "label": "图层 9.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/OTb9bxNfbo4huYxjiWqcDh37ntd"
+            },
+            {
+              "label": "图层 8.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FhN3bL4ZOoqIqtxC2JScfDDbnjh"
+            },
+            {
+              "label": "图层 7.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/ZL2sblKlooUwX1xe9N3cxKI8nRf"
+            },
+            {
+              "label": "图层 6.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/N48pbhQNKoZKgBxKaGpcmqJSnzc"
+            },
+            {
+              "label": "图层 5.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/TapxbeU1TogMmaxw95CcpCJjnTf"
+            },
+            {
+              "label": "图层 4.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/RgP5bNNRXoVK0VxWM9YcQ2NQn5g"
+            },
+            {
+              "label": "图层 3.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/St0AbDZk4o8B6wxsz30cWyv8nsd"
+            },
+            {
+              "label": "图层 2.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/NHzubj9ysoJnxExJApOc5AuYn4f"
+            },
+            {
+              "label": "图层 10.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/K8bgb3hq6oRcJjxX1FqcQjCgnQf"
+            },
+            {
+              "label": "图层 1.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/PnlNbJhbDoyiO6x7NXOccTGenKf"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/Iilmfcax0lBlTydNEbxcYjA5nMQ"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/B-办公商用 Office & Commercial cases/S-西电济南变压器股份有限公司-会议室-全息声学模组，软包(麦韬)",
+          "folderToken": "Iilmfcax0lBlTydNEbxcYjA5nMQ",
+          "zipNameHint": "S-西电济南变压器股份有限公司-会议室-全息声学模组，软包(麦韬)",
+          "files": [
+            {
+              "token": "OTb9bxNfbo4huYxjiWqcDh37ntd",
+              "type": "file",
+              "name": "图层 9.jpg"
+            },
+            {
+              "token": "FhN3bL4ZOoqIqtxC2JScfDDbnjh",
+              "type": "file",
+              "name": "图层 8.jpg"
+            },
+            {
+              "token": "ZL2sblKlooUwX1xe9N3cxKI8nRf",
+              "type": "file",
+              "name": "图层 7.jpg"
+            },
+            {
+              "token": "N48pbhQNKoZKgBxKaGpcmqJSnzc",
+              "type": "file",
+              "name": "图层 6.jpg"
+            },
+            {
+              "token": "TapxbeU1TogMmaxw95CcpCJjnTf",
+              "type": "file",
+              "name": "图层 5.jpg"
+            },
+            {
+              "token": "RgP5bNNRXoVK0VxWM9YcQ2NQn5g",
+              "type": "file",
+              "name": "图层 4.jpg"
+            },
+            {
+              "token": "St0AbDZk4o8B6wxsz30cWyv8nsd",
+              "type": "file",
+              "name": "图层 3.jpg"
+            },
+            {
+              "token": "NHzubj9ysoJnxExJApOc5AuYn4f",
+              "type": "file",
+              "name": "图层 2.jpg"
+            },
+            {
+              "token": "K8bgb3hq6oRcJjxX1FqcQjCgnQf",
+              "type": "file",
+              "name": "图层 10.jpg"
+            },
+            {
+              "token": "PnlNbJhbDoyiO6x7NXOccTGenKf",
               "type": "file",
               "name": "图层 1.jpg"
             }
