@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:08:45.333Z",
+  "updatedAt": "2026-12-31T09:08:57.795Z",
   "notified": {
     "SuPkbSD26o3gStxISgncWwFdnVq": 1787037340,
     "HumCbM9ProQIWmxW1kvcOtnRntd": 1787037485,
@@ -1485,6 +1485,188 @@
             },
             {
               "token": "CQJfb3zyzoa6JaxIwZvcQF9gnge",
+              "type": "file",
+              "name": "图层 1.jpg"
+            }
+          ]
+        }
+      }
+    },
+    "rv_mybcdlbc_jq3ias": {
+      "id": "rv_mybcdlbc_jq3ias",
+      "status": "pending",
+      "createdAt": "2026-12-31T09:08:47.016Z",
+      "updatedAt": "2026-12-31T09:08:57.548Z",
+      "messageId": "om_x100b7c55f44eb8a0b31d56d690b79c4",
+      "messages": [
+        {
+          "openId": "ou_6355ed1e5ec6d298f6644df9e0187534",
+          "name": "郑培友",
+          "messageId": "om_x100b7c55f44eb8a0b31d56d690b79c4"
+        },
+        {
+          "openId": "ou_c575f681cd46a96c9400632d98c5c632",
+          "name": "米拉",
+          "messageId": "om_x100b7c55f45dfcbcb1f436536fdfb8a"
+        }
+      ],
+      "decidedByName": "",
+      "error": "",
+      "groupSent": false,
+      "tokens": [
+        "CAqebZ8vmo36QBxHC86cZm3GnPb",
+        "OoUWbyTR8obEVjxcDfUcCGLhn0e",
+        "MSxKbHu6zoDk3hxLzvqcMHF2nyd",
+        "FVGvb8MtAotZFrxR4QscisLYnfQ",
+        "XVGJbGNloo03PdxGOOFcrBmZnlc",
+        "YhaEblb0Foa2WrxgJotcYlWOnwd",
+        "REoubh4mhoYdlBxVf31cBlDNn3c"
+      ],
+      "spec": {
+        "kind": "zip",
+        "tokens": [
+          "CAqebZ8vmo36QBxHC86cZm3GnPb",
+          "OoUWbyTR8obEVjxcDfUcCGLhn0e",
+          "MSxKbHu6zoDk3hxLzvqcMHF2nyd",
+          "FVGvb8MtAotZFrxR4QscisLYnfQ",
+          "XVGJbGNloo03PdxGOOFcrBmZnlc",
+          "YhaEblb0Foa2WrxgJotcYlWOnwd",
+          "REoubh4mhoYdlBxVf31cBlDNn3c"
+        ],
+        "summary": {
+          "eventLabel": "文件夹有新上传/新建",
+          "folderPath": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京化工大学图书馆-ART-S(袁娅虹)",
+          "fileNames": [
+            "图层 7.jpg",
+            "图层 6.jpg",
+            "图层 5.jpg",
+            "图层 4.jpg",
+            "图层 3.jpg",
+            "图层 2.jpg",
+            "图层 1.jpg"
+          ],
+          "files": [
+            {
+              "name": "图层 7.jpg",
+              "token": "CAqebZ8vmo36QBxHC86cZm3GnPb",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/CAqebZ8vmo36QBxHC86cZm3GnPb"
+            },
+            {
+              "name": "图层 6.jpg",
+              "token": "OoUWbyTR8obEVjxcDfUcCGLhn0e",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/OoUWbyTR8obEVjxcDfUcCGLhn0e"
+            },
+            {
+              "name": "图层 5.jpg",
+              "token": "MSxKbHu6zoDk3hxLzvqcMHF2nyd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/MSxKbHu6zoDk3hxLzvqcMHF2nyd"
+            },
+            {
+              "name": "图层 4.jpg",
+              "token": "FVGvb8MtAotZFrxR4QscisLYnfQ",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FVGvb8MtAotZFrxR4QscisLYnfQ"
+            },
+            {
+              "name": "图层 3.jpg",
+              "token": "XVGJbGNloo03PdxGOOFcrBmZnlc",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XVGJbGNloo03PdxGOOFcrBmZnlc"
+            },
+            {
+              "name": "图层 2.jpg",
+              "token": "YhaEblb0Foa2WrxgJotcYlWOnwd",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YhaEblb0Foa2WrxgJotcYlWOnwd"
+            },
+            {
+              "name": "图层 1.jpg",
+              "token": "REoubh4mhoYdlBxVf31cBlDNn3c",
+              "type": "file",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/REoubh4mhoYdlBxVf31cBlDNn3c"
+            }
+          ],
+          "folder": {
+            "name": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京化工大学图书馆-ART-S(袁娅虹)",
+            "token": "HZfLfUakglQqDGdWIJvcxKMnn0e",
+            "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/HZfLfUakglQqDGdWIJvcxKMnn0e"
+          },
+          "links": [
+            {
+              "label": "图层 7.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/CAqebZ8vmo36QBxHC86cZm3GnPb"
+            },
+            {
+              "label": "图层 6.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/OoUWbyTR8obEVjxcDfUcCGLhn0e"
+            },
+            {
+              "label": "图层 5.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/MSxKbHu6zoDk3hxLzvqcMHF2nyd"
+            },
+            {
+              "label": "图层 4.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/FVGvb8MtAotZFrxR4QscisLYnfQ"
+            },
+            {
+              "label": "图层 3.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/XVGJbGNloo03PdxGOOFcrBmZnlc"
+            },
+            {
+              "label": "图层 2.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/YhaEblb0Foa2WrxgJotcYlWOnwd"
+            },
+            {
+              "label": "图层 1.jpg",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/file/REoubh4mhoYdlBxVf31cBlDNn3c"
+            },
+            {
+              "label": "文件夹",
+              "url": "https://rcn1z5q6iyyc.feishu.cn/drive/folder/HZfLfUakglQqDGdWIJvcxKMnn0e"
+            }
+          ]
+        },
+        "payload": {
+          "reason": "文件夹有新上传/新建",
+          "folderName": "A-Case Gallery案例（图片-视频)/W-文体教育 Education/B-北京化工大学图书馆-ART-S(袁娅虹)",
+          "folderToken": "HZfLfUakglQqDGdWIJvcxKMnn0e",
+          "zipNameHint": "B-北京化工大学图书馆-ART-S(袁娅虹)",
+          "files": [
+            {
+              "token": "CAqebZ8vmo36QBxHC86cZm3GnPb",
+              "type": "file",
+              "name": "图层 7.jpg"
+            },
+            {
+              "token": "OoUWbyTR8obEVjxcDfUcCGLhn0e",
+              "type": "file",
+              "name": "图层 6.jpg"
+            },
+            {
+              "token": "MSxKbHu6zoDk3hxLzvqcMHF2nyd",
+              "type": "file",
+              "name": "图层 5.jpg"
+            },
+            {
+              "token": "FVGvb8MtAotZFrxR4QscisLYnfQ",
+              "type": "file",
+              "name": "图层 4.jpg"
+            },
+            {
+              "token": "XVGJbGNloo03PdxGOOFcrBmZnlc",
+              "type": "file",
+              "name": "图层 3.jpg"
+            },
+            {
+              "token": "YhaEblb0Foa2WrxgJotcYlWOnwd",
+              "type": "file",
+              "name": "图层 2.jpg"
+            },
+            {
+              "token": "REoubh4mhoYdlBxVf31cBlDNn3c",
               "type": "file",
               "name": "图层 1.jpg"
             }
